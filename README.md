@@ -31,7 +31,7 @@
 ## Материалы
 
 - [ОМ1: исходное решение](materials/om1-original.pdf).
-- [ОМ2: предоставленное второе решение](materials/om2-original.pdf).
+- [ОМ2: второе решение](materials/om2-original.pdf).
 - [Воспроизводимые данные для показа](materials/demo-data.json).
 - [Происхождение материалов и границы достоверности](materials/sources.md).
 
