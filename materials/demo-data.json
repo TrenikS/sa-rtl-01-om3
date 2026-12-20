@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "description": "Вымышленные данные для локального прототипа RTL-01. Бонусные величины хранятся в целых сотых.",
+  "demoNowUtc": "2026-12-20T09:00:00Z",
+  "displayTimezone": "Europe/Moscow",
+  "rulesVersion": "family-demo-v1",
+  "customers": [
+    {"customerId": "C-001", "name": "Анна", "adultVerified": true, "pilotEnabled": true},
+    {"customerId": "C-002", "name": "Борис", "adultVerified": true, "pilotEnabled": true},
+    {"customerId": "C-003", "name": "Елена", "adultVerified": true, "pilotEnabled": true},
+    {"customerId": "C-004", "name": "Виктория", "adultVerified": true, "pilotEnabled": true}
+  ],
+  "demoAccounts": [
+    {"login": "anna", "role": "CUSTOMER", "customerId": "C-001"},
+    {"login": "boris", "role": "CUSTOMER", "customerId": "C-002"},
+    {"login": "elena", "role": "CUSTOMER", "customerId": "C-003"},
+    {"login": "victoria", "role": "CUSTOMER", "customerId": "C-004"},
+    {"login": "support", "role": "SUPPORT", "customerId": null}
+  ],
+  "groups": [
+    {"groupId": "G-001", "name": "Семья", "ownerCustomerId": "C-001", "status": "ACTIVE", "createdAt": "2026-12-01T09:00:00Z", "dissolutionRequestedAt": null, "payoutNotBefore": null}
+  ],
+  "memberships": [
+    {"membershipId": "M-001", "groupId": "G-001", "customerId": "C-001", "joinedAt": "2026-12-01T09:00:00Z", "leftAt": null, "rulesVersion": "family-demo-v1", "acceptedAt": "2026-12-01T09:00:00Z"},
+    {"membershipId": "M-002", "groupId": "G-001", "customerId": "C-002", "joinedAt": "2026-12-02T09:00:00Z", "leftAt": null, "rulesVersion": "family-demo-v1", "acceptedAt": "2026-12-02T09:00:00Z"},
+    {"membershipId": "M-003", "groupId": "G-001", "customerId": "C-003", "joinedAt": "2026-12-03T09:00:00Z", "leftAt": null, "rulesVersion": "family-demo-v1", "acceptedAt": "2026-12-03T09:00:00Z"}
+  ],
+  "accounts": [
+    {"accountId": "PA-001", "kind": "PERSONAL", "customerId": "C-001", "groupId": null, "balanceMinor": 8000},
+    {"accountId": "PA-002", "kind": "PERSONAL", "customerId": "C-002", "groupId": null, "balanceMinor": 4000},
+    {"accountId": "PA-003", "kind": "PERSONAL", "customerId": "C-003", "groupId": null, "balanceMinor": 0},
+    {"accountId": "PA-004", "kind": "PERSONAL", "customerId": "C-004", "groupId": null, "balanceMinor": 6000},
+    {"accountId": "FA-001", "kind": "FAMILY", "customerId": null, "groupId": "G-001", "balanceMinor": 30000}
+  ],
+  "lots": [
+    {"lotId": "L-P001", "accountId": "PA-001", "remainingMinor": 8000, "expiresAt": "2027-01-20T20:59:59Z"},
+    {"lotId": "L-P002", "accountId": "PA-002", "remainingMinor": 4000, "expiresAt": "2027-01-20T20:59:59Z"},
+    {"lotId": "L-P004", "accountId": "PA-004", "remainingMinor": 6000, "expiresAt": "2027-01-20T20:59:59Z"},
+    {"lotId": "L-F001", "accountId": "FA-001", "remainingMinor": 10000, "expiresAt": "2027-01-20T20:59:59Z"},
+    {"lotId": "L-F002", "accountId": "FA-001", "remainingMinor": 20000, "expiresAt": "2027-02-20T20:59:59Z"}
+  ],
+  "purchases": [
+    {"receiptRef": "R-042", "receiptKey": "DEMO/STORE-01/POS-01/2026-12-20/000042", "customerId": "C-002", "channel": "POS_DEMO", "amountRubMinor": 200000, "maxDebitMinor": 50000, "occurredAt": "2026-12-20T09:00:00Z"},
+    {"receiptRef": "R-043", "receiptKey": "DEMO/STORE-01/POS-02/2026-12-20/000043", "customerId": "C-003", "channel": "POS_DEMO", "amountRubMinor": 200000, "maxDebitMinor": 50000, "occurredAt": "2026-12-20T09:00:00Z"},
+    {"receiptRef": "R-044", "receiptKey": "DEMO/ONLINE/WEB/2026-12-20/000044", "customerId": "C-004", "channel": "ECOM_DEMO", "amountRubMinor": 200000, "maxDebitMinor": 50000, "occurredAt": "2026-12-20T09:00:00Z"}
+  ],
+  "seedInstructions": {
+    "openingBalances": "Создать начальные приходные операции и проводки для пяти ненулевых партий. Их количество не включать в прирост расходов при приёмке.",
+    "openingEntryOwners": "Личные партии относятся к владельцам счетов, две семейные партии являются демонстрационными начислениями Анны и Елены соответственно.",
+    "initialSuccessfulDebits": 0,
+    "initialOutbox": "Нет недоставленных событий. Подготовка данных не имитирует новые списания.",
+    "reset": "Сброс всей демонстрационной БД допускается только явной командой --reset при остановленном приложении."
+  },
+  "expectedFirstDebit": {
+    "customerId": "C-002",
+    "receiptRef": "R-042",
+    "operationType": "DEBIT",
+    "requestedMinor": 20000,
+    "personalDebitMinor": 4000,
+    "familyDebitMinor": 16000,
+    "personalBalanceAfterMinor": 0,
+    "familyBalanceAfterMinor": 14000,
+    "familyLotRemainingAfterMinor": {"L-F001": 0, "L-F002": 14000},
+    "publicFamilyEntry": {"customerId": "C-002", "deltaMinor": -16000}
+  }
+}
