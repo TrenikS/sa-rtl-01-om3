@@ -1,0 +1,1622 @@
+{
+  "schemaVersion": 1,
+  "product": "RTL-01 · Семейный бонусный аккаунт",
+  "work": "113",
+  "githubLogin": "TrenikS",
+  "stand": "https://om4.test-sec-lab.ru/",
+  "criteriaCommit": "7d171f300849443742bd8eb80ad09386a5bc9e70",
+  "method": "HTTP requests and Chrome browser; only fictional demo data. No database or process access. No cookie values or credentials included.",
+  "note": "The live alert expiry wait was stopped for the submission deadline. Training steps are modelled events. Individual request timings are not a load test.",
+  "observations": [
+    {
+      "label": "01-reset",
+      "atUtc": "2026-12-27T18:47:16Z",
+      "method": "POST",
+      "path": "/reset",
+      "form": {},
+      "httpStatus": 200,
+      "elapsedMs": 47.3,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nДемонстрационные данные восстановлены\nВойти\nАнна\nБорис\nЕлена\nВиктория\nПоддержка\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "02-boris",
+      "atUtc": "2026-12-27T18:47:16Z",
+      "method": "POST",
+      "path": "/action",
+      "form": {
+        "_action": "login",
+        "login": "boris"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 72.4,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nБорис\nВыйти\nСемья\nЛичный остаток 40\nСемейный 300\nACTIVE · Анна, Борис, Елена\nОткрыть мою покупку\nОбщая история\nНет операций\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "03-purchase",
+      "atUtc": "2026-12-27T18:47:16Z",
+      "method": "POST",
+      "path": "/action",
+      "form": {
+        "_action": "purchase"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 48.4,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nБорис\nВыйти\nПокупка R-042\n2 000 ₽ · Лимит 500\nДоступно 340\nКоличество бонусов\nПрименить бонусы\nМоя группа\nОстатки\nЛичный остаток 40\nСемейный 300\nACTIVE · Анна, Борис, Елена\nРежим\nРаботает\nСемейный модуль недоступен\nСбой до записи\nПотеря ответа\nУстановить\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "04-debit-200",
+      "atUtc": "2026-12-27T18:47:16Z",
+      "method": "POST",
+      "path": "/action",
+      "form": {
+        "_action": "debit",
+        "points": "200"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 39.3,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nСписание сохранено\nБорис\nВыйти\nПокупка R-042\n2 000 ₽ · Лимит 500\nДоступно 140\nПрименено 200 бонусов\nOP-R-042\nМоя группа\nОстатки\nЛичный остаток 0\nСемейный 140\nACTIVE · Анна, Борис, Елена\nРежим\nРаботает\nСемейный модуль недоступен\nСбой до записи\nПотеря ответа\nУстановить\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "05-refresh",
+      "atUtc": "2026-12-27T18:47:16Z",
+      "method": "GET",
+      "path": "/",
+      "form": null,
+      "httpStatus": 200,
+      "elapsedMs": 40.1,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nБорис\nВыйти\nПокупка R-042\n2 000 ₽ · Лимит 500\nДоступно 140\nПрименено 200 бонусов\nOP-R-042\nМоя группа\nОстатки\nЛичный остаток 0\nСемейный 140\nACTIVE · Анна, Борис, Елена\nРежим\nРаботает\nСемейный модуль недоступен\nСбой до записи\nПотеря ответа\nУстановить\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "06-repeat-200",
+      "atUtc": "2026-12-27T18:47:16Z",
+      "method": "POST",
+      "path": "/action",
+      "form": {
+        "_action": "debit",
+        "points": "200"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 39.0,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nПовтор операции\nБорис\nВыйти\nПокупка R-042\n2 000 ₽ · Лимит 500\nДоступно 140\nПрименено 200 бонусов\nOP-R-042\nМоя группа\nОстатки\nЛичный остаток 0\nСемейный 140\nACTIVE · Анна, Борис, Елена\nРежим\nРаботает\nСемейный модуль недоступен\nСбой до записи\nПотеря ответа\nУстановить\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "07-conflict-201",
+      "atUtc": "2026-12-27T18:47:16Z",
+      "method": "POST",
+      "path": "/action",
+      "form": {
+        "_action": "debit",
+        "points": "201"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 29.7,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nПокупка уже проведена с другой суммой\nБорис\nВыйти\nПокупка R-042\n2 000 ₽ · Лимит 500\nДоступно 140\nПрименено 200 бонусов\nOP-R-042\nМоя группа\nОстатки\nЛичный остаток 0\nСемейный 140\nACTIVE · Анна, Борис, Елена\nРежим\nРаботает\nСемейный модуль недоступен\nСбой до записи\nПотеря ответа\nУстановить\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "08-anna",
+      "atUtc": "2026-12-27T18:47:16Z",
+      "method": "POST",
+      "path": "/action",
+      "form": {
+        "_action": "login",
+        "login": "anna"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 39.1,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nАнна\nВыйти\nСемья\nЛичный остаток 80\nСемейный 140\nACTIVE · Анна, Борис, Елена\nЗапросить роспуск\nОбщая история\nБорис · −160 бонусов · 27.12 18:47\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "09-anna-group",
+      "atUtc": "2026-12-27T18:47:16Z",
+      "method": "POST",
+      "path": "/action",
+      "form": {
+        "_action": "group"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 35.4,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nАнна\nВыйти\nСемья\nЛичный остаток 80\nСемейный 140\nACTIVE · Анна, Борис, Елена\nЗапросить роспуск\nОбщая история\nБорис · −160 бонусов · 27.12 18:47\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "10-elena",
+      "atUtc": "2026-12-27T18:47:16Z",
+      "method": "POST",
+      "path": "/action",
+      "form": {
+        "_action": "login",
+        "login": "elena"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 41.3,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nЕлена\nВыйти\nСемья\nЛичный остаток 0\nСемейный 140\nACTIVE · Анна, Борис, Елена\nОткрыть мою покупку\nОбщая история\nБорис · −160 бонусов · 27.12 18:47\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "11-victoria",
+      "atUtc": "2026-12-27T18:47:16Z",
+      "method": "POST",
+      "path": "/action",
+      "form": {
+        "_action": "login",
+        "login": "victoria"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 41.7,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nВиктория\nВыйти\nСемья\nЛичный остаток 60\nВы не состоите в семейной группе\nОткрыть мою покупку\nОбщая история\nНет операций\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "12-support",
+      "atUtc": "2026-12-27T18:47:16Z",
+      "method": "POST",
+      "path": "/action",
+      "form": {
+        "_action": "login",
+        "login": "support"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 37.2,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nПоддержка\nВыйти\nЖурнал ошибок\n1798397237 · 8794453f-5e31-4e7e-a026-992db28a035d · OPERATION_CONFLICT\n1798397237 · a44f66a8-4378-4991-94bc-43e43f7e173d · REPEAT\n1798397237 · 037aad2b-b471-4f32-9d27-5232d48c3f5f · OK\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "13-api-0",
+      "atUtc": "2026-12-27T18:47:16Z",
+      "method": "GET",
+      "path": "/api/me/group",
+      "form": null,
+      "httpStatus": 403,
+      "elapsedMs": 33.8,
+      "text": "{\"code\":\"FORBIDDEN\",\"message\":\"Нет доступа\",\"requestId\":\"327ae0c5-5501-487d-adf1-ff65e2a44578\"}"
+    },
+    {
+      "label": "13-api-1",
+      "atUtc": "2026-12-27T18:47:16Z",
+      "method": "GET",
+      "path": "/api/me/purchases/R-042",
+      "form": null,
+      "httpStatus": 403,
+      "elapsedMs": 35.9,
+      "text": "{\"code\":\"FORBIDDEN\",\"message\":\"Нет доступа\",\"requestId\":\"a3e47587-4658-471c-9012-683077885832\"}"
+    },
+    {
+      "label": "13-api-2",
+      "atUtc": "2026-12-27T18:47:16Z",
+      "method": "GET",
+      "path": "/api/support/events",
+      "form": null,
+      "httpStatus": 200,
+      "elapsedMs": 37.8,
+      "text": "{\"events\":[{\"at\":1798397236.5401382,\"code\":\"OK\",\"requestId\":\"037aad2b-b471-4f32-9d27-5232d48c3f5f\"},{\"at\":1798397236.619049,\"code\":\"REPEAT\",\"requestId\":\"a44f66a8-4378-4991-94bc-43e43f7e173d\"},{\"at\":1798397236.651277,\"code\":\"OPERATION_CONFLICT\",\"requestId\":\"8794453f-5e31-4e7e-a026-992db28a035d\"},{\"at\":1798397236.8874211,\"code\":\"FORBIDDEN\",\"requestId\":\"327ae0c5-5501-487d-adf1-ff65e2a44578\"},{\"at\":1798397236.9226527,\"code\":\"FORBIDDEN\",\"requestId\":\"a3e47587-4658-471c-9012-683077885832\"}],\"alert\":false}"
+    },
+    {
+      "label": "14-boris",
+      "atUtc": "2026-12-27T18:47:35Z",
+      "method": "POST",
+      "path": "/action",
+      "form": {
+        "_action": "login",
+        "login": "boris"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 33.1,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nБорис\nВыйти\nСемья\nЛичный остаток 0\nСемейный 140\nACTIVE · Анна, Борис, Елена\nОткрыть мою покупку\nОбщая история\nБорис · −160 бонусов · 27.12 18:47\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "15-api-boris-group",
+      "atUtc": "2026-12-27T18:47:35Z",
+      "method": "GET",
+      "path": "/api/me/group",
+      "form": null,
+      "httpStatus": 200,
+      "elapsedMs": 32.6,
+      "text": "{\"personal\":\"0\",\"group\":\"Семья\",\"members\":[\"Анна\",\"Борис\",\"Елена\"],\"status\":\"ACTIVE\",\"history\":[\"Борис · −160 бонусов · 27.12 18:47\"],\"family\":\"140\"}"
+    },
+    {
+      "label": "16-api-boris-purchase",
+      "atUtc": "2026-12-27T18:47:35Z",
+      "method": "GET",
+      "path": "/api/me/purchases/R-042",
+      "form": null,
+      "httpStatus": 200,
+      "elapsedMs": 39.0,
+      "text": "{\"receiptRef\":\"R-042\",\"amount\":2000,\"limit\":500,\"available\":\"140\",\"operation\":{\"family\":\"140\",\"status\":\"POSTED\",\"personal\":\"0\",\"operationId\":\"OP-R-042\",\"appliedPoints\":\"200\"}}"
+    },
+    {
+      "label": "17-boris-support-forbidden",
+      "atUtc": "2026-12-27T18:47:35Z",
+      "method": "GET",
+      "path": "/api/support/events",
+      "form": null,
+      "httpStatus": 403,
+      "elapsedMs": 33.3,
+      "text": "{\"code\":\"FORBIDDEN\",\"message\":\"Нет доступа\",\"requestId\":\"ac8545d3-3ccb-4cc1-8214-4857bc7a5151\"}"
+    },
+    {
+      "label": "18-boris-dissolve-forbidden",
+      "atUtc": "2026-12-27T18:47:35Z",
+      "method": "POST",
+      "path": "/api/groups/G-001/dissolution",
+      "form": {},
+      "httpStatus": 403,
+      "elapsedMs": 33.3,
+      "text": "{\"code\":\"FORBIDDEN\",\"message\":\"Нет доступа\",\"requestId\":\"43579cfe-62e9-4e86-b76a-de1072e146ea\"}"
+    },
+    {
+      "label": "19-victoria",
+      "atUtc": "2026-12-27T18:47:35Z",
+      "method": "POST",
+      "path": "/action",
+      "form": {
+        "_action": "login",
+        "login": "victoria"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 216.1,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nВиктория\nВыйти\nСемья\nЛичный остаток 60\nВы не состоите в семейной группе\nОткрыть мою покупку\nОбщая история\nНет операций\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "20-victoria-foreign-purchase",
+      "atUtc": "2026-12-27T18:47:35Z",
+      "method": "GET",
+      "path": "/api/me/purchases/R-042",
+      "form": null,
+      "httpStatus": 404,
+      "elapsedMs": 127.5,
+      "text": "{\"code\":\"NOT_FOUND\",\"message\":\"Покупка не найдена\",\"requestId\":\"3120a5ec-9618-4e30-863a-e171f03e65c5\"}"
+    },
+    {
+      "label": "21-victoria-group",
+      "atUtc": "2026-12-27T18:47:35Z",
+      "method": "GET",
+      "path": "/api/me/group",
+      "form": null,
+      "httpStatus": 200,
+      "elapsedMs": 32.6,
+      "text": "{\"personal\":\"60\"}"
+    },
+    {
+      "label": "22-support",
+      "atUtc": "2026-12-27T18:47:35Z",
+      "method": "POST",
+      "path": "/action",
+      "form": {
+        "_action": "login",
+        "login": "support"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 36.2,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nПоддержка\nВыйти\nЖурнал ошибок\n1798397256 · 3120a5ec-9618-4e30-863a-e171f03e65c5 · NOT_FOUND\n1798397256 · 43579cfe-62e9-4e86-b76a-de1072e146ea · FORBIDDEN\n1798397256 · ac8545d3-3ccb-4cc1-8214-4857bc7a5151 · FORBIDDEN\n1798397237 · a3e47587-4658-471c-9012-683077885832 · FORBIDDEN\n1798397237 · 327ae0c5-5501-487d-adf1-ff65e2a44578 · FORBIDDEN\n1798397237 · 8794453f-5e31-4e7e-a026-992db28a035d · OPERATION_CONFLICT\n1798397237 · a44f66a8-4378-4991-94bc-43e43f7e173d · REPEAT\n1798397237 · 037aad2b-b471-4f32-9d27-5232d48c3f5f · OK\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "23-support-debit-forbidden",
+      "atUtc": "2026-12-27T18:47:35Z",
+      "method": "POST",
+      "path": "/api/me/purchases/R-042/debit",
+      "form": {
+        "points": "200"
+      },
+      "httpStatus": 403,
+      "elapsedMs": 80.4,
+      "text": "{\"code\":\"FORBIDDEN\",\"message\":\"Нет доступа\",\"requestId\":\"fedcd67c-a0ad-4792-b70a-f0998bed6ef3\"}"
+    },
+    {
+      "label": "30-validation-reset",
+      "atUtc": "2026-12-27T18:48:19Z",
+      "method": "POST",
+      "path": "/reset",
+      "form": {},
+      "httpStatus": 200,
+      "elapsedMs": 32.4,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nДемонстрационные данные восстановлены\nВойти\nАнна\nБорис\nЕлена\nВиктория\nПоддержка\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "31-validation-boris",
+      "atUtc": "2026-12-27T18:48:19Z",
+      "method": "POST",
+      "path": "/action",
+      "form": {
+        "_action": "login",
+        "login": "boris"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 43.0,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nБорис\nВыйти\nСемья\nЛичный остаток 40\nСемейный 300\nACTIVE · Анна, Борис, Елена\nОткрыть мою покупку\nОбщая история\nНет операций\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "32-validation-0",
+      "atUtc": "2026-12-27T18:48:19Z",
+      "method": "POST",
+      "path": "/api/me/purchases/R-042/debit",
+      "form": {
+        "points": "0"
+      },
+      "httpStatus": 422,
+      "elapsedMs": 34.6,
+      "text": "{\"code\":\"INVALID_POINTS\",\"message\":\"Укажите положительную сумму до сотых\",\"requestId\":\"72d04fb0-93dc-42b0-87e4-c407775bc618\"}"
+    },
+    {
+      "label": "32-validation-1",
+      "atUtc": "2026-12-27T18:48:19Z",
+      "method": "POST",
+      "path": "/api/me/purchases/R-042/debit",
+      "form": {
+        "points": "-1"
+      },
+      "httpStatus": 422,
+      "elapsedMs": 38.6,
+      "text": "{\"code\":\"INVALID_POINTS\",\"message\":\"Укажите положительную сумму до сотых\",\"requestId\":\"1f18d7b8-6308-4c98-84a7-49de4c12fe26\"}"
+    },
+    {
+      "label": "32-validation-2",
+      "atUtc": "2026-12-27T18:48:20Z",
+      "method": "POST",
+      "path": "/api/me/purchases/R-042/debit",
+      "form": {
+        "points": ""
+      },
+      "httpStatus": 422,
+      "elapsedMs": 272.8,
+      "text": "{\"code\":\"INVALID_POINTS\",\"message\":\"Укажите положительную сумму до сотых\",\"requestId\":\"298400f8-95d4-40e7-af9c-9652adb6fc7d\"}"
+    },
+    {
+      "label": "32-validation-3",
+      "atUtc": "2026-12-27T18:48:20Z",
+      "method": "POST",
+      "path": "/api/me/purchases/R-042/debit",
+      "form": {
+        "points": "1.001"
+      },
+      "httpStatus": 422,
+      "elapsedMs": 60.5,
+      "text": "{\"code\":\"INVALID_POINTS\",\"message\":\"Укажите положительную сумму до сотых\",\"requestId\":\"e9d4cc24-c762-4ab4-9f03-227b020633bf\"}"
+    },
+    {
+      "label": "32-validation-4",
+      "atUtc": "2026-12-27T18:48:20Z",
+      "method": "POST",
+      "path": "/api/me/purchases/R-042/debit",
+      "form": {
+        "points": "501"
+      },
+      "httpStatus": 422,
+      "elapsedMs": 31.8,
+      "text": "{\"code\":\"PURCHASE_LIMIT_EXCEEDED\",\"message\":\"Лимит покупки 500 бонусов\",\"requestId\":\"0c19bcb8-03cb-42e7-962d-9742dcdecb83\"}"
+    },
+    {
+      "label": "32-validation-5",
+      "atUtc": "2026-12-27T18:48:20Z",
+      "method": "POST",
+      "path": "/api/me/purchases/R-042/debit",
+      "form": {
+        "points": "340.01"
+      },
+      "httpStatus": 409,
+      "elapsedMs": 40.8,
+      "text": "{\"code\":\"INSUFFICIENT_POINTS\",\"message\":\"Недостаточно бонусов. Доступно 340\",\"requestId\":\"e1a33459-fa53-4311-b2b7-a4f981db8e97\"}"
+    },
+    {
+      "label": "33-validation-balances",
+      "atUtc": "2026-12-27T18:48:20Z",
+      "method": "GET",
+      "path": "/api/me/group",
+      "form": null,
+      "httpStatus": 200,
+      "elapsedMs": 36.0,
+      "text": "{\"personal\":\"40\",\"group\":\"Семья\",\"members\":[\"Анна\",\"Борис\",\"Елена\"],\"status\":\"ACTIVE\",\"history\":[],\"family\":\"300\"}"
+    },
+    {
+      "label": "34-boundary-340",
+      "atUtc": "2026-12-27T18:48:20Z",
+      "method": "POST",
+      "path": "/api/me/purchases/R-042/debit",
+      "form": {
+        "points": "340"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 36.9,
+      "text": "{\"code\":\"OK\",\"message\":\"Списание сохранено\",\"requestId\":\"c7340f42-547e-4d5b-8b3a-b62ced148869\",\"operationId\":\"OP-R-042\",\"status\":\"POSTED\",\"appliedPoints\":\"340\",\"personal\":\"0\",\"family\":\"0\"}"
+    },
+    {
+      "label": "35-fraction-reset",
+      "atUtc": "2026-12-27T18:48:20Z",
+      "method": "POST",
+      "path": "/reset",
+      "form": {},
+      "httpStatus": 200,
+      "elapsedMs": 48.8,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nДемонстрационные данные восстановлены\nВойти\nАнна\nБорис\nЕлена\nВиктория\nПоддержка\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "36-fraction-boris",
+      "atUtc": "2026-12-27T18:48:20Z",
+      "method": "POST",
+      "path": "/action",
+      "form": {
+        "_action": "login",
+        "login": "boris"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 39.3,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nБорис\nВыйти\nСемья\nЛичный остаток 40\nСемейный 300\nACTIVE · Анна, Борис, Елена\nОткрыть мою покупку\nОбщая история\nНет операций\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "37-fraction-001",
+      "atUtc": "2026-12-27T18:48:21Z",
+      "method": "POST",
+      "path": "/api/me/purchases/R-042/debit",
+      "form": {
+        "points": "0.01"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 1036.1,
+      "text": "{\"code\":\"OK\",\"message\":\"Списание сохранено\",\"requestId\":\"03f7d0f5-e280-4f4a-8206-ae54a12069ec\",\"operationId\":\"OP-R-042\",\"status\":\"POSTED\",\"appliedPoints\":\"0,01\",\"personal\":\"39,99\",\"family\":\"300\"}"
+    },
+    {
+      "label": "38-fraction-balances",
+      "atUtc": "2026-12-27T18:48:21Z",
+      "method": "GET",
+      "path": "/api/me/group",
+      "form": null,
+      "httpStatus": 200,
+      "elapsedMs": 36.6,
+      "text": "{\"personal\":\"39,99\",\"group\":\"Семья\",\"members\":[\"Анна\",\"Борис\",\"Елена\"],\"status\":\"ACTIVE\",\"history\":[],\"family\":\"300\"}"
+    },
+    {
+      "label": "40-balances-after-error",
+      "atUtc": "2026-12-27T18:48:21Z",
+      "method": "GET",
+      "path": "/api/me/group",
+      "form": null,
+      "httpStatus": 200,
+      "elapsedMs": 48.4,
+      "text": "{\"personal\":\"40\",\"group\":\"Семья\",\"members\":[\"Анна\",\"Борис\",\"Елена\"],\"status\":\"ACTIVE\",\"history\":[],\"family\":\"300\"}"
+    },
+    {
+      "label": "40-boris",
+      "atUtc": "2026-12-27T18:48:21Z",
+      "method": "POST",
+      "path": "/action",
+      "form": {
+        "_action": "login",
+        "login": "boris"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 37.0,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nБорис\nВыйти\nСемья\nЛичный остаток 40\nСемейный 300\nACTIVE · Анна, Борис, Елена\nОткрыть мою покупку\nОбщая история\nНет операций\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "40-debit-error",
+      "atUtc": "2026-12-27T18:48:21Z",
+      "method": "POST",
+      "path": "/api/me/purchases/R-042/debit",
+      "form": {
+        "points": "200"
+      },
+      "httpStatus": 503,
+      "elapsedMs": 31.9,
+      "text": "{\"code\":\"FAMILY_UNAVAILABLE\",\"message\":\"Семейное списание недоступно. Личные · 40\",\"requestId\":\"e389caf0-f97d-41df-83a2-f36c889c24b3\"}"
+    },
+    {
+      "label": "40-events",
+      "atUtc": "2026-12-27T18:48:22Z",
+      "method": "GET",
+      "path": "/api/support/events",
+      "form": null,
+      "httpStatus": 200,
+      "elapsedMs": 50.1,
+      "text": "{\"events\":[{\"at\":1798397302.027085,\"code\":\"FAMILY_UNAVAILABLE\",\"requestId\":\"e389caf0-f97d-41df-83a2-f36c889c24b3\"},{\"at\":1798397302.424019,\"code\":\"OK\",\"requestId\":\"69ba307d-36d6-4c45-b6b0-cc0d0d832344\"}],\"alert\":false}"
+    },
+    {
+      "label": "40-final-balances",
+      "atUtc": "2026-12-27T18:48:22Z",
+      "method": "GET",
+      "path": "/api/me/group",
+      "form": null,
+      "httpStatus": 200,
+      "elapsedMs": 35.4,
+      "text": "{\"personal\":\"0\",\"group\":\"Семья\",\"members\":[\"Анна\",\"Борис\",\"Елена\"],\"status\":\"ACTIVE\",\"history\":[\"Борис · −160 бонусов · 27.12 18:48\"],\"family\":\"140\"}"
+    },
+    {
+      "label": "40-mode",
+      "atUtc": "2026-12-27T18:48:21Z",
+      "method": "POST",
+      "path": "/action",
+      "form": {
+        "_action": "mode",
+        "mode": "family_unavailable"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 284.7,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nБорис\nВыйти\nСемья\nЛичный остаток 40\nСемейный 300\nACTIVE · Анна, Борис, Елена\nОткрыть мою покупку\nОбщая история\nНет операций\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "40-normal",
+      "atUtc": "2026-12-27T18:48:22Z",
+      "method": "POST",
+      "path": "/action",
+      "form": {
+        "_action": "mode",
+        "mode": "normal"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 104.5,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nБорис\nВыйти\nСемья\nЛичный остаток 40\nСемейный 300\nACTIVE · Анна, Борис, Елена\nОткрыть мою покупку\nОбщая история\nНет операций\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "40-purchase-after-error",
+      "atUtc": "2026-12-27T18:48:22Z",
+      "method": "GET",
+      "path": "/api/me/purchases/R-042",
+      "form": null,
+      "httpStatus": 200,
+      "elapsedMs": 207.7,
+      "text": "{\"receiptRef\":\"R-042\",\"amount\":2000,\"limit\":500,\"available\":\"40\",\"operation\":null}"
+    },
+    {
+      "label": "40-purchase-before",
+      "atUtc": "2026-12-27T18:48:21Z",
+      "method": "GET",
+      "path": "/api/me/purchases/R-042",
+      "form": null,
+      "httpStatus": 200,
+      "elapsedMs": 32.2,
+      "text": "{\"receiptRef\":\"R-042\",\"amount\":2000,\"limit\":500,\"available\":\"40\",\"operation\":null}"
+    },
+    {
+      "label": "40-reset",
+      "atUtc": "2026-12-27T18:48:21Z",
+      "method": "POST",
+      "path": "/reset",
+      "form": {},
+      "httpStatus": 200,
+      "elapsedMs": 35.7,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nДемонстрационные данные восстановлены\nВойти\nАнна\nБорис\nЕлена\nВиктория\nПоддержка\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "40-retry",
+      "atUtc": "2026-12-27T18:48:22Z",
+      "method": "POST",
+      "path": "/api/me/purchases/R-042/debit",
+      "form": {
+        "points": "200"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 35.6,
+      "text": "{\"code\":\"OK\",\"message\":\"Списание сохранено\",\"requestId\":\"69ba307d-36d6-4c45-b6b0-cc0d0d832344\",\"operationId\":\"OP-R-042\",\"status\":\"POSTED\",\"appliedPoints\":\"200\",\"personal\":\"0\",\"family\":\"140\"}"
+    },
+    {
+      "label": "40-support",
+      "atUtc": "2026-12-27T18:48:22Z",
+      "method": "POST",
+      "path": "/action",
+      "form": {
+        "_action": "login",
+        "login": "support"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 48.2,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nПоддержка\nВыйти\nЖурнал ошибок\n1798397302 · 69ba307d-36d6-4c45-b6b0-cc0d0d832344 · OK\n1798397302 · e389caf0-f97d-41df-83a2-f36c889c24b3 · FAMILY_UNAVAILABLE\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "41-balances-after-error",
+      "atUtc": "2026-12-27T18:48:22Z",
+      "method": "GET",
+      "path": "/api/me/group",
+      "form": null,
+      "httpStatus": 200,
+      "elapsedMs": 30.8,
+      "text": "{\"personal\":\"40\",\"group\":\"Семья\",\"members\":[\"Анна\",\"Борис\",\"Елена\"],\"status\":\"ACTIVE\",\"history\":[],\"family\":\"300\"}"
+    },
+    {
+      "label": "41-boris",
+      "atUtc": "2026-12-27T18:48:22Z",
+      "method": "POST",
+      "path": "/action",
+      "form": {
+        "_action": "login",
+        "login": "boris"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 32.8,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nБорис\nВыйти\nСемья\nЛичный остаток 40\nСемейный 300\nACTIVE · Анна, Борис, Елена\nОткрыть мою покупку\nОбщая история\nНет операций\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "41-debit-error",
+      "atUtc": "2026-12-27T18:48:22Z",
+      "method": "POST",
+      "path": "/api/me/purchases/R-042/debit",
+      "form": {
+        "points": "200"
+      },
+      "httpStatus": 503,
+      "elapsedMs": 46.7,
+      "text": "{\"code\":\"STORAGE_UNAVAILABLE\",\"message\":\"Не удалось сохранить списание\",\"requestId\":\"e927d9bf-ff46-4018-9e9c-890ef86d1f42\"}"
+    },
+    {
+      "label": "41-events",
+      "atUtc": "2026-12-27T18:48:22Z",
+      "method": "GET",
+      "path": "/api/support/events",
+      "form": null,
+      "httpStatus": 200,
+      "elapsedMs": 31.2,
+      "text": "{\"events\":[{\"at\":1798397302.7767992,\"code\":\"STORAGE_UNAVAILABLE\",\"requestId\":\"e927d9bf-ff46-4018-9e9c-890ef86d1f42\"},{\"at\":1798397302.9050884,\"code\":\"OK\",\"requestId\":\"63bdbf90-7e51-44be-9d3f-7fe2e8a25056\"}],\"alert\":false}"
+    },
+    {
+      "label": "41-final-balances",
+      "atUtc": "2026-12-27T18:48:22Z",
+      "method": "GET",
+      "path": "/api/me/group",
+      "form": null,
+      "httpStatus": 200,
+      "elapsedMs": 28.5,
+      "text": "{\"personal\":\"0\",\"group\":\"Семья\",\"members\":[\"Анна\",\"Борис\",\"Елена\"],\"status\":\"ACTIVE\",\"history\":[\"Борис · −160 бонусов · 27.12 18:48\"],\"family\":\"140\"}"
+    },
+    {
+      "label": "41-mode",
+      "atUtc": "2026-12-27T18:48:22Z",
+      "method": "POST",
+      "path": "/action",
+      "form": {
+        "_action": "mode",
+        "mode": "rollback_before_commit"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 66.2,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nБорис\nВыйти\nСемья\nЛичный остаток 40\nСемейный 300\nACTIVE · Анна, Борис, Елена\nОткрыть мою покупку\nОбщая история\nНет операций\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "41-normal",
+      "atUtc": "2026-12-27T18:48:22Z",
+      "method": "POST",
+      "path": "/action",
+      "form": {
+        "_action": "mode",
+        "mode": "normal"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 33.4,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nБорис\nВыйти\nСемья\nЛичный остаток 40\nСемейный 300\nACTIVE · Анна, Борис, Елена\nОткрыть мою покупку\nОбщая история\nНет операций\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "41-purchase-after-error",
+      "atUtc": "2026-12-27T18:48:22Z",
+      "method": "GET",
+      "path": "/api/me/purchases/R-042",
+      "form": null,
+      "httpStatus": 200,
+      "elapsedMs": 29.6,
+      "text": "{\"receiptRef\":\"R-042\",\"amount\":2000,\"limit\":500,\"available\":\"340\",\"operation\":null}"
+    },
+    {
+      "label": "41-purchase-before",
+      "atUtc": "2026-12-27T18:48:22Z",
+      "method": "GET",
+      "path": "/api/me/purchases/R-042",
+      "form": null,
+      "httpStatus": 200,
+      "elapsedMs": 32.4,
+      "text": "{\"receiptRef\":\"R-042\",\"amount\":2000,\"limit\":500,\"available\":\"340\",\"operation\":null}"
+    },
+    {
+      "label": "41-reset",
+      "atUtc": "2026-12-27T18:48:22Z",
+      "method": "POST",
+      "path": "/reset",
+      "form": {},
+      "httpStatus": 200,
+      "elapsedMs": 34.9,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nДемонстрационные данные восстановлены\nВойти\nАнна\nБорис\nЕлена\nВиктория\nПоддержка\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "41-retry",
+      "atUtc": "2026-12-27T18:48:22Z",
+      "method": "POST",
+      "path": "/api/me/purchases/R-042/debit",
+      "form": {
+        "points": "200"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 36.7,
+      "text": "{\"code\":\"OK\",\"message\":\"Списание сохранено\",\"requestId\":\"63bdbf90-7e51-44be-9d3f-7fe2e8a25056\",\"operationId\":\"OP-R-042\",\"status\":\"POSTED\",\"appliedPoints\":\"200\",\"personal\":\"0\",\"family\":\"140\"}"
+    },
+    {
+      "label": "41-support",
+      "atUtc": "2026-12-27T18:48:22Z",
+      "method": "POST",
+      "path": "/action",
+      "form": {
+        "_action": "login",
+        "login": "support"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 34.3,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nПоддержка\nВыйти\nЖурнал ошибок\n1798397303 · 63bdbf90-7e51-44be-9d3f-7fe2e8a25056 · OK\n1798397303 · e927d9bf-ff46-4018-9e9c-890ef86d1f42 · STORAGE_UNAVAILABLE\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "42-balances-after-error",
+      "atUtc": "2026-12-27T18:48:23Z",
+      "method": "GET",
+      "path": "/api/me/group",
+      "form": null,
+      "httpStatus": 200,
+      "elapsedMs": 29.3,
+      "text": "{\"personal\":\"0\",\"group\":\"Семья\",\"members\":[\"Анна\",\"Борис\",\"Елена\"],\"status\":\"ACTIVE\",\"history\":[\"Борис · −160 бонусов · 27.12 18:48\"],\"family\":\"140\"}"
+    },
+    {
+      "label": "42-boris",
+      "atUtc": "2026-12-27T18:48:22Z",
+      "method": "POST",
+      "path": "/action",
+      "form": {
+        "_action": "login",
+        "login": "boris"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 59.8,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nБорис\nВыйти\nСемья\nЛичный остаток 40\nСемейный 300\nACTIVE · Анна, Борис, Елена\nОткрыть мою покупку\nОбщая история\nНет операций\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "42-debit-error",
+      "atUtc": "2026-12-27T18:48:23Z",
+      "method": "POST",
+      "path": "/api/me/purchases/R-042/debit",
+      "form": {
+        "points": "200"
+      },
+      "httpStatus": 503,
+      "elapsedMs": 35.8,
+      "text": "{\"code\":\"UNKNOWN\",\"message\":\"Результат неизвестен. Повторите исходный запрос\",\"requestId\":\"cc22bdbe-1595-4ea7-a3b5-d8d459b559f5\"}"
+    },
+    {
+      "label": "42-events",
+      "atUtc": "2026-12-27T18:48:23Z",
+      "method": "GET",
+      "path": "/api/support/events",
+      "form": null,
+      "httpStatus": 200,
+      "elapsedMs": 29.2,
+      "text": "{\"events\":[{\"at\":1798397303.7439218,\"code\":\"UNKNOWN\",\"requestId\":\"cc22bdbe-1595-4ea7-a3b5-d8d459b559f5\"},{\"at\":1798397303.8836396,\"code\":\"REPEAT\",\"requestId\":\"3d6be7d9-b708-4e70-a37c-d96f896297f3\"}],\"alert\":false}"
+    },
+    {
+      "label": "42-final-balances",
+      "atUtc": "2026-12-27T18:48:23Z",
+      "method": "GET",
+      "path": "/api/me/group",
+      "form": null,
+      "httpStatus": 200,
+      "elapsedMs": 35.4,
+      "text": "{\"personal\":\"0\",\"group\":\"Семья\",\"members\":[\"Анна\",\"Борис\",\"Елена\"],\"status\":\"ACTIVE\",\"history\":[\"Борис · −160 бонусов · 27.12 18:48\"],\"family\":\"140\"}"
+    },
+    {
+      "label": "42-mode",
+      "atUtc": "2026-12-27T18:48:23Z",
+      "method": "POST",
+      "path": "/action",
+      "form": {
+        "_action": "mode",
+        "mode": "drop_response_after_commit"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 54.3,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nБорис\nВыйти\nСемья\nЛичный остаток 40\nСемейный 300\nACTIVE · Анна, Борис, Елена\nОткрыть мою покупку\nОбщая история\nНет операций\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "42-normal",
+      "atUtc": "2026-12-27T18:48:23Z",
+      "method": "POST",
+      "path": "/action",
+      "form": {
+        "_action": "mode",
+        "mode": "normal"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 37.2,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nБорис\nВыйти\nСемья\nЛичный остаток 0\nСемейный 140\nACTIVE · Анна, Борис, Елена\nОткрыть мою покупку\nОбщая история\nБорис · −160 бонусов · 27.12 18:48\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "42-purchase-after-error",
+      "atUtc": "2026-12-27T18:48:23Z",
+      "method": "GET",
+      "path": "/api/me/purchases/R-042",
+      "form": null,
+      "httpStatus": 200,
+      "elapsedMs": 28.3,
+      "text": "{\"receiptRef\":\"R-042\",\"amount\":2000,\"limit\":500,\"available\":\"140\",\"operation\":{\"family\":\"140\",\"status\":\"POSTED\",\"personal\":\"0\",\"operationId\":\"OP-R-042\",\"appliedPoints\":\"200\"}}"
+    },
+    {
+      "label": "42-purchase-before",
+      "atUtc": "2026-12-27T18:48:23Z",
+      "method": "GET",
+      "path": "/api/me/purchases/R-042",
+      "form": null,
+      "httpStatus": 200,
+      "elapsedMs": 545.3,
+      "text": "{\"receiptRef\":\"R-042\",\"amount\":2000,\"limit\":500,\"available\":\"340\",\"operation\":null}"
+    },
+    {
+      "label": "42-reset",
+      "atUtc": "2026-12-27T18:48:22Z",
+      "method": "POST",
+      "path": "/reset",
+      "form": {},
+      "httpStatus": 200,
+      "elapsedMs": 40.5,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nДемонстрационные данные восстановлены\nВойти\nАнна\nБорис\nЕлена\nВиктория\nПоддержка\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "42-retry",
+      "atUtc": "2026-12-27T18:48:23Z",
+      "method": "POST",
+      "path": "/api/me/purchases/R-042/debit",
+      "form": {
+        "points": "200"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 42.3,
+      "text": "{\"code\":\"REPEAT\",\"message\":\"Повтор операции\",\"requestId\":\"3d6be7d9-b708-4e70-a37c-d96f896297f3\",\"family\":\"140\",\"status\":\"POSTED\",\"personal\":\"0\",\"operationId\":\"OP-R-042\",\"appliedPoints\":\"200\"}"
+    },
+    {
+      "label": "42-support",
+      "atUtc": "2026-12-27T18:48:23Z",
+      "method": "POST",
+      "path": "/action",
+      "form": {
+        "_action": "login",
+        "login": "support"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 41.3,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nПоддержка\nВыйти\nЖурнал ошибок\n1798397304 · 3d6be7d9-b708-4e70-a37c-d96f896297f3 · REPEAT\n1798397304 · cc22bdbe-1595-4ea7-a3b5-d8d459b559f5 · UNKNOWN\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "45-dissolution-reset",
+      "atUtc": "2026-12-27T18:48:23Z",
+      "method": "POST",
+      "path": "/reset",
+      "form": {},
+      "httpStatus": 200,
+      "elapsedMs": 30.4,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nДемонстрационные данные восстановлены\nВойти\nАнна\nБорис\nЕлена\nВиктория\nПоддержка\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "46-dissolution-boris",
+      "atUtc": "2026-12-27T18:48:24Z",
+      "method": "POST",
+      "path": "/action",
+      "form": {
+        "_action": "login",
+        "login": "boris"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 1032.7,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nБорис\nВыйти\nСемья\nЛичный остаток 40\nСемейный 300\nACTIVE · Анна, Борис, Елена\nОткрыть мою покупку\nОбщая история\nНет операций\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "47-open-before-dissolution",
+      "atUtc": "2026-12-27T18:48:24Z",
+      "method": "GET",
+      "path": "/api/me/purchases/R-042",
+      "form": null,
+      "httpStatus": 200,
+      "elapsedMs": 28.6,
+      "text": "{\"receiptRef\":\"R-042\",\"amount\":2000,\"limit\":500,\"available\":\"340\",\"operation\":null}"
+    },
+    {
+      "label": "48-dissolution-anna",
+      "atUtc": "2026-12-27T18:48:25Z",
+      "method": "POST",
+      "path": "/action",
+      "form": {
+        "_action": "login",
+        "login": "anna"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 28.7,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nАнна\nВыйти\nСемья\nЛичный остаток 80\nСемейный 300\nACTIVE · Анна, Борис, Елена\nЗапросить роспуск\nОбщая история\nНет операций\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "49-owner-dissolution",
+      "atUtc": "2026-12-27T18:48:25Z",
+      "method": "POST",
+      "path": "/api/groups/G-001/dissolution",
+      "form": {},
+      "httpStatus": 200,
+      "elapsedMs": 32.9,
+      "text": "{\"code\":\"DISSOLVING\",\"message\":\"Роспуск запрошен\",\"requestId\":\"9b688704-6506-44fe-8283-babab5403129\",\"payoutNotBefore\":1798483705.1515124,\"requestedAt\":1798397305.1515124}"
+    },
+    {
+      "label": "50-boris-after-dissolution",
+      "atUtc": "2026-12-27T18:48:25Z",
+      "method": "POST",
+      "path": "/action",
+      "form": {
+        "_action": "login",
+        "login": "boris"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 34.3,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nБорис\nВыйти\nСемья\nЛичный остаток 40\nСемейный 300\nDISSOLVING · Анна, Борис, Елена\nОткрыть мою покупку\nОбщая история\nНет операций\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "51-dissolution-debit-denied",
+      "atUtc": "2026-12-27T18:48:25Z",
+      "method": "POST",
+      "path": "/api/me/purchases/R-042/debit",
+      "form": {
+        "points": "200"
+      },
+      "httpStatus": 409,
+      "elapsedMs": 34.2,
+      "text": "{\"code\":\"FAMILY_NOT_AVAILABLE\",\"message\":\"Семейные бонусы недоступны: группа распускается. Доступно личных: 40\",\"requestId\":\"b9241cfe-4d99-40df-a819-2b6ec155cda7\"}"
+    },
+    {
+      "label": "52-dissolution-balances",
+      "atUtc": "2026-12-27T18:48:25Z",
+      "method": "GET",
+      "path": "/api/me/group",
+      "form": null,
+      "httpStatus": 200,
+      "elapsedMs": 36.2,
+      "text": "{\"personal\":\"40\",\"group\":\"Семья\",\"members\":[\"Анна\",\"Борис\",\"Елена\"],\"status\":\"DISSOLVING\",\"history\":[],\"family\":\"300\"}"
+    },
+    {
+      "label": "53-dissolution-personal40",
+      "atUtc": "2026-12-27T18:48:25Z",
+      "method": "POST",
+      "path": "/api/me/purchases/R-042/debit",
+      "form": {
+        "points": "40"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 60.4,
+      "text": "{\"code\":\"OK\",\"message\":\"Списание сохранено\",\"requestId\":\"9d52b55c-7561-4a6e-ba39-a6b834e603ba\",\"operationId\":\"OP-R-042\",\"status\":\"POSTED\",\"appliedPoints\":\"40\",\"personal\":\"0\",\"family\":\"300\"}"
+    },
+    {
+      "label": "54-dissolution-final",
+      "atUtc": "2026-12-27T18:48:25Z",
+      "method": "GET",
+      "path": "/api/me/group",
+      "form": null,
+      "httpStatus": 200,
+      "elapsedMs": 36.6,
+      "text": "{\"personal\":\"0\",\"group\":\"Семья\",\"members\":[\"Анна\",\"Борис\",\"Елена\"],\"status\":\"DISSOLVING\",\"history\":[],\"family\":\"300\"}"
+    },
+    {
+      "label": "60-concurrent-reset",
+      "atUtc": "2026-12-27T18:48:55Z",
+      "method": "POST",
+      "path": "/reset",
+      "form": {},
+      "httpStatus": 200,
+      "elapsedMs": 38.8,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nДемонстрационные данные восстановлены\nВойти\nАнна\nБорис\nЕлена\nВиктория\nПоддержка\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "61-concurrent-boris",
+      "atUtc": "2026-12-27T18:48:56Z",
+      "method": "POST",
+      "path": "/action",
+      "form": {
+        "_action": "login",
+        "login": "boris"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 39.2,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nБорис\nВыйти\nСемья\nЛичный остаток 40\nСемейный 300\nACTIVE · Анна, Борис, Елена\nОткрыть мою покупку\nОбщая история\nНет операций\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "62-concurrent-elena",
+      "atUtc": "2026-12-27T18:48:56Z",
+      "method": "POST",
+      "path": "/action",
+      "form": {
+        "_action": "login",
+        "login": "elena"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 40.0,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nЕлена\nВыйти\nСемья\nЛичный остаток 0\nСемейный 300\nACTIVE · Анна, Борис, Елена\nОткрыть мою покупку\nОбщая история\nНет операций\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "63-race-boris",
+      "atUtc": "2026-12-27T18:48:56Z",
+      "method": "POST",
+      "path": "/api/me/purchases/R-042/debit",
+      "form": {
+        "points": "200"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 57.9,
+      "text": "{\"code\":\"OK\",\"message\":\"Списание сохранено\",\"requestId\":\"90e0e2a3-a785-4fce-be41-d450106d3b29\",\"operationId\":\"OP-R-042\",\"status\":\"POSTED\",\"appliedPoints\":\"200\",\"personal\":\"0\",\"family\":\"140\"}"
+    },
+    {
+      "label": "64-race-elena",
+      "atUtc": "2026-12-27T18:48:56Z",
+      "method": "POST",
+      "path": "/api/me/purchases/R-043/debit",
+      "form": {
+        "points": "200"
+      },
+      "httpStatus": 409,
+      "elapsedMs": 255.3,
+      "text": "{\"code\":\"INSUFFICIENT_POINTS\",\"message\":\"Недостаточно бонусов. Доступно 140\",\"requestId\":\"0b1ae50f-7e29-4f15-b6b8-e35686ce3a64\"}"
+    },
+    {
+      "label": "65-race-boris-after",
+      "atUtc": "2026-12-27T18:48:56Z",
+      "method": "GET",
+      "path": "/api/me/group",
+      "form": null,
+      "httpStatus": 200,
+      "elapsedMs": 28.9,
+      "text": "{\"personal\":\"0\",\"group\":\"Семья\",\"members\":[\"Анна\",\"Борис\",\"Елена\"],\"status\":\"ACTIVE\",\"history\":[\"Борис · −160 бонусов · 27.12 18:48\"],\"family\":\"140\"}"
+    },
+    {
+      "label": "66-race-elena-after",
+      "atUtc": "2026-12-27T18:48:56Z",
+      "method": "GET",
+      "path": "/api/me/group",
+      "form": null,
+      "httpStatus": 200,
+      "elapsedMs": 35.2,
+      "text": "{\"personal\":\"0\",\"group\":\"Семья\",\"members\":[\"Анна\",\"Борис\",\"Елена\"],\"status\":\"ACTIVE\",\"history\":[\"Борис · −160 бонусов · 27.12 18:48\"],\"family\":\"140\"}"
+    },
+    {
+      "label": "67-snapshot-reset",
+      "atUtc": "2026-12-27T18:48:56Z",
+      "method": "POST",
+      "path": "/reset",
+      "form": {},
+      "httpStatus": 200,
+      "elapsedMs": 34.5,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nДемонстрационные данные восстановлены\nВойти\nАнна\nБорис\nЕлена\nВиктория\nПоддержка\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "68-snapshot-boris",
+      "atUtc": "2026-12-27T18:48:56Z",
+      "method": "POST",
+      "path": "/action",
+      "form": {
+        "_action": "login",
+        "login": "boris"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 34.6,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nБорис\nВыйти\nСемья\nЛичный остаток 40\nСемейный 300\nACTIVE · Анна, Борис, Елена\nОткрыть мою покупку\nОбщая история\nНет операций\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "69-snapshot-first",
+      "atUtc": "2026-12-27T18:48:56Z",
+      "method": "POST",
+      "path": "/api/me/purchases/R-042/debit",
+      "form": {
+        "points": "200"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 41.5,
+      "text": "{\"code\":\"OK\",\"message\":\"Списание сохранено\",\"requestId\":\"37d475f0-03b6-4505-bf08-2de77f0a00cb\",\"operationId\":\"OP-R-042\",\"status\":\"POSTED\",\"appliedPoints\":\"200\",\"personal\":\"0\",\"family\":\"140\"}"
+    },
+    {
+      "label": "70-snapshot-elena",
+      "atUtc": "2026-12-27T18:48:56Z",
+      "method": "POST",
+      "path": "/action",
+      "form": {
+        "_action": "login",
+        "login": "elena"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 31.1,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nЕлена\nВыйти\nСемья\nЛичный остаток 0\nСемейный 140\nACTIVE · Анна, Борис, Елена\nОткрыть мою покупку\nОбщая история\nБорис · −160 бонусов · 27.12 18:48\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "71-snapshot-second",
+      "atUtc": "2026-12-27T18:48:56Z",
+      "method": "POST",
+      "path": "/api/me/purchases/R-043/debit",
+      "form": {
+        "points": "100"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 30.1,
+      "text": "{\"code\":\"OK\",\"message\":\"Списание сохранено\",\"requestId\":\"840491a8-2bd7-4974-b0e4-072ad398ec19\",\"operationId\":\"OP-R-043\",\"status\":\"POSTED\",\"appliedPoints\":\"100\",\"personal\":\"0\",\"family\":\"40\"}"
+    },
+    {
+      "label": "72-snapshot-boris-again",
+      "atUtc": "2026-12-27T18:48:57Z",
+      "method": "POST",
+      "path": "/action",
+      "form": {
+        "_action": "login",
+        "login": "boris"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 312.8,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nБорис\nВыйти\nСемья\nЛичный остаток 0\nСемейный 40\nACTIVE · Анна, Борис, Елена\nОткрыть мою покупку\nОбщая история\nБорис · −160 бонусов · 27.12 18:48\nЕлена · −100 бонусов · 27.12 18:48\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "73-snapshot-repeat",
+      "atUtc": "2026-12-27T18:48:57Z",
+      "method": "POST",
+      "path": "/api/me/purchases/R-042/debit",
+      "form": {
+        "points": "200"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 68.6,
+      "text": "{\"code\":\"REPEAT\",\"message\":\"Повтор операции\",\"requestId\":\"014da25b-1db8-4eb5-85f3-11d111967422\",\"family\":\"140\",\"status\":\"POSTED\",\"personal\":\"0\",\"operationId\":\"OP-R-042\",\"appliedPoints\":\"200\"}"
+    },
+    {
+      "label": "74-snapshot-current",
+      "atUtc": "2026-12-27T18:48:57Z",
+      "method": "GET",
+      "path": "/api/me/group",
+      "form": null,
+      "httpStatus": 200,
+      "elapsedMs": 45.5,
+      "text": "{\"personal\":\"0\",\"group\":\"Семья\",\"members\":[\"Анна\",\"Борис\",\"Елена\"],\"status\":\"ACTIVE\",\"history\":[\"Борис · −160 бонусов · 27.12 18:48\",\"Елена · −100 бонусов · 27.12 18:48\"],\"family\":\"40\"}"
+    },
+    {
+      "label": "75-alarm-reset",
+      "atUtc": "2026-12-27T18:48:57Z",
+      "method": "POST",
+      "path": "/reset",
+      "form": {},
+      "httpStatus": 200,
+      "elapsedMs": 39.0,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nДемонстрационные данные восстановлены\nВойти\nАнна\nБорис\nЕлена\nВиктория\nПоддержка\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "76-alarm-boris",
+      "atUtc": "2026-12-27T18:48:57Z",
+      "method": "POST",
+      "path": "/action",
+      "form": {
+        "_action": "login",
+        "login": "boris"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 62.3,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nБорис\nВыйти\nСемья\nЛичный остаток 40\nСемейный 300\nACTIVE · Анна, Борис, Елена\nОткрыть мою покупку\nОбщая история\nНет операций\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "77-alarm-mode",
+      "atUtc": "2026-12-27T18:48:57Z",
+      "method": "POST",
+      "path": "/action",
+      "form": {
+        "_action": "mode",
+        "mode": "family_unavailable"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 37.2,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nБорис\nВыйти\nСемья\nЛичный остаток 40\nСемейный 300\nACTIVE · Анна, Борис, Елена\nОткрыть мою покупку\nОбщая история\nНет операций\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "78-alarm-error-1",
+      "atUtc": "2026-12-27T18:48:57Z",
+      "method": "POST",
+      "path": "/api/me/purchases/R-042/debit",
+      "form": {
+        "points": "200"
+      },
+      "httpStatus": 503,
+      "elapsedMs": 39.2,
+      "text": "{\"code\":\"FAMILY_UNAVAILABLE\",\"message\":\"Семейное списание недоступно. Личные · 40\",\"requestId\":\"76a4aed9-024f-40c5-8e02-16aa222ae0ba\"}"
+    },
+    {
+      "label": "78-alarm-error-2",
+      "atUtc": "2026-12-27T18:48:57Z",
+      "method": "POST",
+      "path": "/api/me/purchases/R-042/debit",
+      "form": {
+        "points": "200"
+      },
+      "httpStatus": 503,
+      "elapsedMs": 42.1,
+      "text": "{\"code\":\"FAMILY_UNAVAILABLE\",\"message\":\"Семейное списание недоступно. Личные · 40\",\"requestId\":\"34c03b20-910a-4610-a81d-09c1da30abd9\"}"
+    },
+    {
+      "label": "78-alarm-error-3",
+      "atUtc": "2026-12-27T18:48:57Z",
+      "method": "POST",
+      "path": "/api/me/purchases/R-042/debit",
+      "form": {
+        "points": "200"
+      },
+      "httpStatus": 503,
+      "elapsedMs": 68.6,
+      "text": "{\"code\":\"FAMILY_UNAVAILABLE\",\"message\":\"Семейное списание недоступно. Личные · 40\",\"requestId\":\"2e9b5daf-4686-4f9e-b5b3-77cb6621696e\"}"
+    },
+    {
+      "label": "79-alarm-monitor-1",
+      "atUtc": "2026-12-27T18:48:57Z",
+      "method": "GET",
+      "path": "/monitor/data",
+      "form": null,
+      "httpStatus": 200,
+      "elapsedMs": 32.7,
+      "text": "{\"code\":\"113\",\"title\":\"Моя группа\",\"brand\":\"Семья • Клуб\",\"at\":1798397337.6784117,\"started\":true,\"rules\":[{\"title\":\"Ошибки списания\",\"unit\":\"событий\",\"limit\":3,\"op\":\">=\",\"rule\":\"Поддержка видит сигнал при 3 уникальных requestId с FAMILY_UNAVAILABLE или STORAGE_UNAVAILABLE за 5 минут. Недостаток баллов и ошибки прав исключены.\",\"clear\":\"Когда за последние 5 минут остаётся меньше трёх ошибок, сигнал снимается.\",\"alert\":\"Семейное списание недоступно\",\"steps\":[[0,0,false,\"Не хватает баллов, счётчик не меняется\"],[10,1,false,\"R1 · FAMILY_UNAVAILABLE\"],[20,1,false,\"Дубликат R1 исключён\"],[40,2,false,\"R2 · STORAGE_UNAVAILABLE\"],[60,3,true,\"R3 · FAMILY_UNAVAILABLE\"],[310,2,false,\"R1 вне окна\"]]}],\"hint\":\"У Бориса включите недоступность семейного модуля и запросите сумму больше личного остатка. Отдельно проверьте «Сбой до записи».\",\"source\":\"docs/runbook.md:75\",\"assumption\":\"\",\"errors\":[],\"cadence\":0,\"history\":[[1798397152.5590596,[[0,false]],[0,0,null]],[1798397155.554872,[[0,false]],[1,0,9.8]],[1798397158.5845582,[[0,false]],[1,0,9.8]],[1798397161.5889957,[[0,false]],[1,0,9.8]],[1798397164.592496,[[0,false]],[1,0,9.8]],[1798397170.6024716,[[0,false]],[1,0,9.8]],[1798397172.168306,[[0,false]],[1,0,9.8]],[1798397177.081337,[[0,false]],[2,0,68.5]],[1798397180.121562,[[0,false]],[2,0,68.5]],[1798397183.1492293,[[0,false]],[2,0,68.5]],[1798397186.7738132,[[0,false]],[2,0,68.5]],[1798397189.47061,[[0,false]],[3,0,68.5]],[1798397192.4765623,[[0,false]],[3,0,68.5]],[1798397195.5251167,[[0,false]],[3,0,68.5]],[1798397198.603717,[[0,false]],[3,0,68.5]],[1798397201.628914,[[0,false]],[3,0,68.5]],[1798397204.6318498,[[0,false]],[3,0,68.5]],[1798397210.6473348,[[0,false]],[3,0,68.5]],[1798397213.6528857,[[0,false]],[2,0,68.5]],[1798397216.6580124,[[0,false]],[2,0,68.5]],[1798397219.6659112,[[0,false]],[2,0,68.5]],[1798397222.768541,[[0,false]],[2,0,68.5]],[1798397226.2351172,[[0,false]],[2,0,68.5]],[1798397229.269821,[[0,false]],[2,0,68.5]],[1798397232.27459,[[0,false]],[1,0,10.5]],[1798397235.2996585,[[0,false]],[1,0,10.5]],[1798397237.3056674,[[0,false]],[17,0,197.1]],[1798397241.3067482,[[0,false]],[17,0,197.1]],[1798397244.403505,[[0,false]],[17,0,197.1]],[1798397247.4311762,[[0,false]],[16,0,197.1]],[1798397250.4339497,[[0,false]],[16,0,197.1]],[1798397253.4378417,[[0,false]],[16,0,197.1]],[1798397256.0950198,[[0,false]],[26,0,184.1]],[1798397259.469543,[[0,false]],[27,0,184.1]],[1798397262.4750166,[[0,false]],[27,0,184.1]],[1798397265.490266,[[0,false]],[27,0,184.1]],[1798397268.5023298,[[0,false]],[27,0,184.1]],[1798397271.50635,[[0,false]],[27,0,184.1]],[1798397274.5119529,[[0,false]],[27,0,184.1]],[1798397277.516979,[[0,false]],[27,0,184.1]],[1798397280.5201204,[[0,false]],[27,0,184.1]],[1798397282.0674922,[[0,false]],[27,0,184.1]],[1798397285.426676,[[0,false]],[28,0,184.1]],[1798397289.7898679,[[0,false]],[28,0,184.1]],[1798397292.7946694,[[0,false]],[28,0,184.1]],[1798397295.7972937,[[0,false]],[28,0,184.1]],[1798397300.5249445,[[0,false]],[24,0,184.1]],[1798397301.9595702,[[0,false]],[29,0,184.1]],[1798397302.50568,[[1,false]],[37,1,184.1]],[1798397302.688282,[[0,false]],[41,1,183.8]],[1798397302.97509,[[1,false]],[49,2,183.8]],[1798397304.0270102,[[0,false]],[63,3,183.8]],[1798397305.3148098,[[0,false]],[71,3,183.8]],[1798397307.8344834,[[0,false]],[73,3,183.8]],[1798397310.8385978,[[0,false]],[73,3,183.8]],[1798397313.9902196,[[0,false]],[73,3,183.8]],[1798397317.0652735,[[0,false]],[62,3,40.7]],[1798397320.0726318,[[0,false]],[62,3,40.7]],[1798397323.076826,[[0,false]],[62,3,40.7]],[1798397326.1689887,[[0,false]],[62,3,40.7]],[1798397329.179448,[[0,false]],[62,3,40.7]],[1798397332.1831863,[[0,false]],[62,3,40.7]],[1798397335.262468,[[0,false]],[63,3,183.8]],[1798397337.6073382,[[0,false]],[82,3,183.8]],[1798397337.646607,[[1,false]],[83,3,183.8]]],\"events\":[[1798397337.646607,0,1,false,\"change\"],[1798397303.0462894,0,0,false,\"change\"],[1798397302.7775056,0,1,false,\"change\"],[1798397302.5960987,0,0,false,\"change\"],[1798397302.0276885,0,1,false,\"change\"]]}"
+    },
+    {
+      "label": "79-alarm-monitor-2",
+      "atUtc": "2026-12-27T18:48:57Z",
+      "method": "GET",
+      "path": "/monitor/data",
+      "form": null,
+      "httpStatus": 200,
+      "elapsedMs": 34.6,
+      "text": "{\"code\":\"113\",\"title\":\"Моя группа\",\"brand\":\"Семья • Клуб\",\"at\":1798397337.7549965,\"started\":true,\"rules\":[{\"title\":\"Ошибки списания\",\"unit\":\"событий\",\"limit\":3,\"op\":\">=\",\"rule\":\"Поддержка видит сигнал при 3 уникальных requestId с FAMILY_UNAVAILABLE или STORAGE_UNAVAILABLE за 5 минут. Недостаток баллов и ошибки прав исключены.\",\"clear\":\"Когда за последние 5 минут остаётся меньше трёх ошибок, сигнал снимается.\",\"alert\":\"Семейное списание недоступно\",\"steps\":[[0,0,false,\"Не хватает баллов, счётчик не меняется\"],[10,1,false,\"R1 · FAMILY_UNAVAILABLE\"],[20,1,false,\"Дубликат R1 исключён\"],[40,2,false,\"R2 · STORAGE_UNAVAILABLE\"],[60,3,true,\"R3 · FAMILY_UNAVAILABLE\"],[310,2,false,\"R1 вне окна\"]]}],\"hint\":\"У Бориса включите недоступность семейного модуля и запросите сумму больше личного остатка. Отдельно проверьте «Сбой до записи».\",\"source\":\"docs/runbook.md:75\",\"assumption\":\"\",\"errors\":[],\"cadence\":0,\"history\":[[1798397152.5590596,[[0,false]],[0,0,null]],[1798397155.554872,[[0,false]],[1,0,9.8]],[1798397158.5845582,[[0,false]],[1,0,9.8]],[1798397161.5889957,[[0,false]],[1,0,9.8]],[1798397164.592496,[[0,false]],[1,0,9.8]],[1798397170.6024716,[[0,false]],[1,0,9.8]],[1798397172.168306,[[0,false]],[1,0,9.8]],[1798397177.081337,[[0,false]],[2,0,68.5]],[1798397180.121562,[[0,false]],[2,0,68.5]],[1798397183.1492293,[[0,false]],[2,0,68.5]],[1798397186.7738132,[[0,false]],[2,0,68.5]],[1798397189.47061,[[0,false]],[3,0,68.5]],[1798397192.4765623,[[0,false]],[3,0,68.5]],[1798397195.5251167,[[0,false]],[3,0,68.5]],[1798397198.603717,[[0,false]],[3,0,68.5]],[1798397201.628914,[[0,false]],[3,0,68.5]],[1798397204.6318498,[[0,false]],[3,0,68.5]],[1798397210.6473348,[[0,false]],[3,0,68.5]],[1798397213.6528857,[[0,false]],[2,0,68.5]],[1798397216.6580124,[[0,false]],[2,0,68.5]],[1798397219.6659112,[[0,false]],[2,0,68.5]],[1798397222.768541,[[0,false]],[2,0,68.5]],[1798397226.2351172,[[0,false]],[2,0,68.5]],[1798397229.269821,[[0,false]],[2,0,68.5]],[1798397232.27459,[[0,false]],[1,0,10.5]],[1798397235.2996585,[[0,false]],[1,0,10.5]],[1798397237.3056674,[[0,false]],[17,0,197.1]],[1798397241.3067482,[[0,false]],[17,0,197.1]],[1798397244.403505,[[0,false]],[17,0,197.1]],[1798397247.4311762,[[0,false]],[16,0,197.1]],[1798397250.4339497,[[0,false]],[16,0,197.1]],[1798397253.4378417,[[0,false]],[16,0,197.1]],[1798397256.0950198,[[0,false]],[26,0,184.1]],[1798397259.469543,[[0,false]],[27,0,184.1]],[1798397262.4750166,[[0,false]],[27,0,184.1]],[1798397265.490266,[[0,false]],[27,0,184.1]],[1798397268.5023298,[[0,false]],[27,0,184.1]],[1798397271.50635,[[0,false]],[27,0,184.1]],[1798397274.5119529,[[0,false]],[27,0,184.1]],[1798397277.516979,[[0,false]],[27,0,184.1]],[1798397280.5201204,[[0,false]],[27,0,184.1]],[1798397282.0674922,[[0,false]],[27,0,184.1]],[1798397285.426676,[[0,false]],[28,0,184.1]],[1798397289.7898679,[[0,false]],[28,0,184.1]],[1798397292.7946694,[[0,false]],[28,0,184.1]],[1798397295.7972937,[[0,false]],[28,0,184.1]],[1798397300.5249445,[[0,false]],[24,0,184.1]],[1798397301.9595702,[[0,false]],[29,0,184.1]],[1798397302.50568,[[1,false]],[37,1,184.1]],[1798397302.688282,[[0,false]],[41,1,183.8]],[1798397302.97509,[[1,false]],[49,2,183.8]],[1798397304.0270102,[[0,false]],[63,3,183.8]],[1798397305.3148098,[[0,false]],[71,3,183.8]],[1798397307.8344834,[[0,false]],[73,3,183.8]],[1798397310.8385978,[[0,false]],[73,3,183.8]],[1798397313.9902196,[[0,false]],[73,3,183.8]],[1798397317.0652735,[[0,false]],[62,3,40.7]],[1798397320.0726318,[[0,false]],[62,3,40.7]],[1798397323.076826,[[0,false]],[62,3,40.7]],[1798397326.1689887,[[0,false]],[62,3,40.7]],[1798397329.179448,[[0,false]],[62,3,40.7]],[1798397332.1831863,[[0,false]],[62,3,40.7]],[1798397335.262468,[[0,false]],[63,3,183.8]],[1798397337.6073382,[[0,false]],[82,3,183.8]],[1798397337.646607,[[1,false]],[83,3,183.8]],[1798397337.7230227,[[2,false]],[84,4,183.8]]],\"events\":[[1798397337.7230227,0,2,false,\"change\"],[1798397337.646607,0,1,false,\"change\"],[1798397303.0462894,0,0,false,\"change\"],[1798397302.7775056,0,1,false,\"change\"],[1798397302.5960987,0,0,false,\"change\"],[1798397302.0276885,0,1,false,\"change\"]]}"
+    },
+    {
+      "label": "79-alarm-monitor-3",
+      "atUtc": "2026-12-27T18:48:57Z",
+      "method": "GET",
+      "path": "/monitor/data",
+      "form": null,
+      "httpStatus": 200,
+      "elapsedMs": 43.4,
+      "text": "{\"code\":\"113\",\"title\":\"Моя группа\",\"brand\":\"Семья • Клуб\",\"at\":1798397337.8680236,\"started\":true,\"rules\":[{\"title\":\"Ошибки списания\",\"unit\":\"событий\",\"limit\":3,\"op\":\">=\",\"rule\":\"Поддержка видит сигнал при 3 уникальных requestId с FAMILY_UNAVAILABLE или STORAGE_UNAVAILABLE за 5 минут. Недостаток баллов и ошибки прав исключены.\",\"clear\":\"Когда за последние 5 минут остаётся меньше трёх ошибок, сигнал снимается.\",\"alert\":\"Семейное списание недоступно\",\"steps\":[[0,0,false,\"Не хватает баллов, счётчик не меняется\"],[10,1,false,\"R1 · FAMILY_UNAVAILABLE\"],[20,1,false,\"Дубликат R1 исключён\"],[40,2,false,\"R2 · STORAGE_UNAVAILABLE\"],[60,3,true,\"R3 · FAMILY_UNAVAILABLE\"],[310,2,false,\"R1 вне окна\"]]}],\"hint\":\"У Бориса включите недоступность семейного модуля и запросите сумму больше личного остатка. Отдельно проверьте «Сбой до записи».\",\"source\":\"docs/runbook.md:75\",\"assumption\":\"\",\"errors\":[],\"cadence\":0,\"history\":[[1798397152.5590596,[[0,false]],[0,0,null]],[1798397155.554872,[[0,false]],[1,0,9.8]],[1798397158.5845582,[[0,false]],[1,0,9.8]],[1798397161.5889957,[[0,false]],[1,0,9.8]],[1798397164.592496,[[0,false]],[1,0,9.8]],[1798397170.6024716,[[0,false]],[1,0,9.8]],[1798397172.168306,[[0,false]],[1,0,9.8]],[1798397177.081337,[[0,false]],[2,0,68.5]],[1798397180.121562,[[0,false]],[2,0,68.5]],[1798397183.1492293,[[0,false]],[2,0,68.5]],[1798397186.7738132,[[0,false]],[2,0,68.5]],[1798397189.47061,[[0,false]],[3,0,68.5]],[1798397192.4765623,[[0,false]],[3,0,68.5]],[1798397195.5251167,[[0,false]],[3,0,68.5]],[1798397198.603717,[[0,false]],[3,0,68.5]],[1798397201.628914,[[0,false]],[3,0,68.5]],[1798397204.6318498,[[0,false]],[3,0,68.5]],[1798397210.6473348,[[0,false]],[3,0,68.5]],[1798397213.6528857,[[0,false]],[2,0,68.5]],[1798397216.6580124,[[0,false]],[2,0,68.5]],[1798397219.6659112,[[0,false]],[2,0,68.5]],[1798397222.768541,[[0,false]],[2,0,68.5]],[1798397226.2351172,[[0,false]],[2,0,68.5]],[1798397229.269821,[[0,false]],[2,0,68.5]],[1798397232.27459,[[0,false]],[1,0,10.5]],[1798397235.2996585,[[0,false]],[1,0,10.5]],[1798397237.3056674,[[0,false]],[17,0,197.1]],[1798397241.3067482,[[0,false]],[17,0,197.1]],[1798397244.403505,[[0,false]],[17,0,197.1]],[1798397247.4311762,[[0,false]],[16,0,197.1]],[1798397250.4339497,[[0,false]],[16,0,197.1]],[1798397253.4378417,[[0,false]],[16,0,197.1]],[1798397256.0950198,[[0,false]],[26,0,184.1]],[1798397259.469543,[[0,false]],[27,0,184.1]],[1798397262.4750166,[[0,false]],[27,0,184.1]],[1798397265.490266,[[0,false]],[27,0,184.1]],[1798397268.5023298,[[0,false]],[27,0,184.1]],[1798397271.50635,[[0,false]],[27,0,184.1]],[1798397274.5119529,[[0,false]],[27,0,184.1]],[1798397277.516979,[[0,false]],[27,0,184.1]],[1798397280.5201204,[[0,false]],[27,0,184.1]],[1798397282.0674922,[[0,false]],[27,0,184.1]],[1798397285.426676,[[0,false]],[28,0,184.1]],[1798397289.7898679,[[0,false]],[28,0,184.1]],[1798397292.7946694,[[0,false]],[28,0,184.1]],[1798397295.7972937,[[0,false]],[28,0,184.1]],[1798397300.5249445,[[0,false]],[24,0,184.1]],[1798397301.9595702,[[0,false]],[29,0,184.1]],[1798397302.50568,[[1,false]],[37,1,184.1]],[1798397302.688282,[[0,false]],[41,1,183.8]],[1798397302.97509,[[1,false]],[49,2,183.8]],[1798397304.0270102,[[0,false]],[63,3,183.8]],[1798397305.3148098,[[0,false]],[71,3,183.8]],[1798397307.8344834,[[0,false]],[73,3,183.8]],[1798397310.8385978,[[0,false]],[73,3,183.8]],[1798397313.9902196,[[0,false]],[73,3,183.8]],[1798397317.0652735,[[0,false]],[62,3,40.7]],[1798397320.0726318,[[0,false]],[62,3,40.7]],[1798397323.076826,[[0,false]],[62,3,40.7]],[1798397326.1689887,[[0,false]],[62,3,40.7]],[1798397329.179448,[[0,false]],[62,3,40.7]],[1798397332.1831863,[[0,false]],[62,3,40.7]],[1798397335.262468,[[0,false]],[63,3,183.8]],[1798397337.6073382,[[0,false]],[82,3,183.8]],[1798397337.646607,[[1,false]],[83,3,183.8]],[1798397337.7230227,[[2,false]],[84,4,183.8]],[1798397337.8178916,[[3,true]],[85,5,183.8]]],\"events\":[[1798397337.8178916,0,3,true,\"on\"],[1798397337.7230227,0,2,false,\"change\"],[1798397337.646607,0,1,false,\"change\"],[1798397303.0462894,0,0,false,\"change\"],[1798397302.7775056,0,1,false,\"change\"],[1798397302.5960987,0,0,false,\"change\"],[1798397302.0276885,0,1,false,\"change\"]]}"
+    },
+    {
+      "label": "80-alarm-support",
+      "atUtc": "2026-12-27T18:48:57Z",
+      "method": "POST",
+      "path": "/action",
+      "form": {
+        "_action": "login",
+        "login": "support"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 34.0,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nПоддержка\nВыйти\nЖурнал ошибок\nСемейное списание недоступно\n1798397338 · 2e9b5daf-4686-4f9e-b5b3-77cb6621696e · FAMILY_UNAVAILABLE\n1798397338 · 34c03b20-910a-4610-a81d-09c1da30abd9 · FAMILY_UNAVAILABLE\n1798397338 · 76a4aed9-024f-40c5-8e02-16aa222ae0ba · FAMILY_UNAVAILABLE\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "81-alarm-events",
+      "atUtc": "2026-12-27T18:48:57Z",
+      "method": "GET",
+      "path": "/api/support/events",
+      "form": null,
+      "httpStatus": 200,
+      "elapsedMs": 30.8,
+      "text": "{\"events\":[{\"at\":1798397337.6459455,\"code\":\"FAMILY_UNAVAILABLE\",\"requestId\":\"76a4aed9-024f-40c5-8e02-16aa222ae0ba\"},{\"at\":1798397337.722511,\"code\":\"FAMILY_UNAVAILABLE\",\"requestId\":\"34c03b20-910a-4610-a81d-09c1da30abd9\"},{\"at\":1798397337.8141,\"code\":\"FAMILY_UNAVAILABLE\",\"requestId\":\"2e9b5daf-4686-4f9e-b5b3-77cb6621696e\"}],\"alert\":true}"
+    },
+    {
+      "label": "82-alarm-monitor-active",
+      "atUtc": "2026-12-27T18:48:57Z",
+      "method": "GET",
+      "path": "/monitor/data",
+      "form": null,
+      "httpStatus": 200,
+      "elapsedMs": 33.0,
+      "text": "{\"code\":\"113\",\"title\":\"Моя группа\",\"brand\":\"Семья • Клуб\",\"at\":1798397337.9698899,\"started\":true,\"rules\":[{\"title\":\"Ошибки списания\",\"unit\":\"событий\",\"limit\":3,\"op\":\">=\",\"rule\":\"Поддержка видит сигнал при 3 уникальных requestId с FAMILY_UNAVAILABLE или STORAGE_UNAVAILABLE за 5 минут. Недостаток баллов и ошибки прав исключены.\",\"clear\":\"Когда за последние 5 минут остаётся меньше трёх ошибок, сигнал снимается.\",\"alert\":\"Семейное списание недоступно\",\"steps\":[[0,0,false,\"Не хватает баллов, счётчик не меняется\"],[10,1,false,\"R1 · FAMILY_UNAVAILABLE\"],[20,1,false,\"Дубликат R1 исключён\"],[40,2,false,\"R2 · STORAGE_UNAVAILABLE\"],[60,3,true,\"R3 · FAMILY_UNAVAILABLE\"],[310,2,false,\"R1 вне окна\"]]}],\"hint\":\"У Бориса включите недоступность семейного модуля и запросите сумму больше личного остатка. Отдельно проверьте «Сбой до записи».\",\"source\":\"docs/runbook.md:75\",\"assumption\":\"\",\"errors\":[],\"cadence\":0,\"history\":[[1798397152.5590596,[[0,false]],[0,0,null]],[1798397155.554872,[[0,false]],[1,0,9.8]],[1798397158.5845582,[[0,false]],[1,0,9.8]],[1798397161.5889957,[[0,false]],[1,0,9.8]],[1798397164.592496,[[0,false]],[1,0,9.8]],[1798397170.6024716,[[0,false]],[1,0,9.8]],[1798397172.168306,[[0,false]],[1,0,9.8]],[1798397177.081337,[[0,false]],[2,0,68.5]],[1798397180.121562,[[0,false]],[2,0,68.5]],[1798397183.1492293,[[0,false]],[2,0,68.5]],[1798397186.7738132,[[0,false]],[2,0,68.5]],[1798397189.47061,[[0,false]],[3,0,68.5]],[1798397192.4765623,[[0,false]],[3,0,68.5]],[1798397195.5251167,[[0,false]],[3,0,68.5]],[1798397198.603717,[[0,false]],[3,0,68.5]],[1798397201.628914,[[0,false]],[3,0,68.5]],[1798397204.6318498,[[0,false]],[3,0,68.5]],[1798397210.6473348,[[0,false]],[3,0,68.5]],[1798397213.6528857,[[0,false]],[2,0,68.5]],[1798397216.6580124,[[0,false]],[2,0,68.5]],[1798397219.6659112,[[0,false]],[2,0,68.5]],[1798397222.768541,[[0,false]],[2,0,68.5]],[1798397226.2351172,[[0,false]],[2,0,68.5]],[1798397229.269821,[[0,false]],[2,0,68.5]],[1798397232.27459,[[0,false]],[1,0,10.5]],[1798397235.2996585,[[0,false]],[1,0,10.5]],[1798397237.3056674,[[0,false]],[17,0,197.1]],[1798397241.3067482,[[0,false]],[17,0,197.1]],[1798397244.403505,[[0,false]],[17,0,197.1]],[1798397247.4311762,[[0,false]],[16,0,197.1]],[1798397250.4339497,[[0,false]],[16,0,197.1]],[1798397253.4378417,[[0,false]],[16,0,197.1]],[1798397256.0950198,[[0,false]],[26,0,184.1]],[1798397259.469543,[[0,false]],[27,0,184.1]],[1798397262.4750166,[[0,false]],[27,0,184.1]],[1798397265.490266,[[0,false]],[27,0,184.1]],[1798397268.5023298,[[0,false]],[27,0,184.1]],[1798397271.50635,[[0,false]],[27,0,184.1]],[1798397274.5119529,[[0,false]],[27,0,184.1]],[1798397277.516979,[[0,false]],[27,0,184.1]],[1798397280.5201204,[[0,false]],[27,0,184.1]],[1798397282.0674922,[[0,false]],[27,0,184.1]],[1798397285.426676,[[0,false]],[28,0,184.1]],[1798397289.7898679,[[0,false]],[28,0,184.1]],[1798397292.7946694,[[0,false]],[28,0,184.1]],[1798397295.7972937,[[0,false]],[28,0,184.1]],[1798397300.5249445,[[0,false]],[24,0,184.1]],[1798397301.9595702,[[0,false]],[29,0,184.1]],[1798397302.50568,[[1,false]],[37,1,184.1]],[1798397302.688282,[[0,false]],[41,1,183.8]],[1798397302.97509,[[1,false]],[49,2,183.8]],[1798397304.0270102,[[0,false]],[63,3,183.8]],[1798397305.3148098,[[0,false]],[71,3,183.8]],[1798397307.8344834,[[0,false]],[73,3,183.8]],[1798397310.8385978,[[0,false]],[73,3,183.8]],[1798397313.9902196,[[0,false]],[73,3,183.8]],[1798397317.0652735,[[0,false]],[62,3,40.7]],[1798397320.0726318,[[0,false]],[62,3,40.7]],[1798397323.076826,[[0,false]],[62,3,40.7]],[1798397326.1689887,[[0,false]],[62,3,40.7]],[1798397329.179448,[[0,false]],[62,3,40.7]],[1798397332.1831863,[[0,false]],[62,3,40.7]],[1798397335.262468,[[0,false]],[63,3,183.8]],[1798397337.6073382,[[0,false]],[82,3,183.8]],[1798397337.646607,[[1,false]],[83,3,183.8]],[1798397337.7230227,[[2,false]],[84,4,183.8]],[1798397337.9050047,[[3,true]],[86,6,183.8]]],\"events\":[[1798397337.8178916,0,3,true,\"on\"],[1798397337.7230227,0,2,false,\"change\"],[1798397337.646607,0,1,false,\"change\"],[1798397303.0462894,0,0,false,\"change\"],[1798397302.7775056,0,1,false,\"change\"],[1798397302.5960987,0,0,false,\"change\"],[1798397302.0276885,0,1,false,\"change\"]]}"
+    },
+    {
+      "label": "83-alarm-restore",
+      "atUtc": "2026-12-27T18:48:57Z",
+      "method": "POST",
+      "path": "/action",
+      "form": {
+        "_action": "mode",
+        "mode": "normal"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 41.7,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nНет доступа\nПоддержка\nВыйти\nЖурнал ошибок\nСемейное списание недоступно\n1798397338 · 2e9b5daf-4686-4f9e-b5b3-77cb6621696e · FAMILY_UNAVAILABLE\n1798397338 · 34c03b20-910a-4610-a81d-09c1da30abd9 · FAMILY_UNAVAILABLE\n1798397338 · 76a4aed9-024f-40c5-8e02-16aa222ae0ba · FAMILY_UNAVAILABLE\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "84-security-boris",
+      "atUtc": "2026-12-27T18:49:36Z",
+      "method": "POST",
+      "path": "/action",
+      "form": {
+        "_action": "login",
+        "login": "boris"
+      },
+      "extraHeaders": null,
+      "httpStatus": 200,
+      "elapsedMs": 43.5,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nБорис\nВыйти\nСемья\nЛичный остаток 40\nСемейный 300\nACTIVE · Анна, Борис, Елена\nОткрыть мою покупку\nОбщая история\nНет операций\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "85-cross-origin-debit",
+      "atUtc": "2026-12-27T18:49:36Z",
+      "method": "POST",
+      "path": "/api/me/purchases/R-042/debit",
+      "form": {
+        "points": "200"
+      },
+      "extraHeaders": {
+        "Origin": "https://example.invalid",
+        "Referer": "https://example.invalid/"
+      },
+      "httpStatus": 403,
+      "elapsedMs": 57.7,
+      "text": "{\"detail\":\"Не удалось проверить источник запроса. Откройте страницу входа заново и повторите попытку.\"}"
+    },
+    {
+      "label": "86-foreign-header-group",
+      "atUtc": "2026-12-27T18:49:36Z",
+      "method": "GET",
+      "path": "/api/me/group",
+      "form": null,
+      "extraHeaders": {
+        "Origin": "https://example.invalid"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 58.0,
+      "text": "{\"personal\":\"40\",\"group\":\"Семья\",\"members\":[\"Анна\",\"Борис\",\"Елена\"],\"status\":\"ACTIVE\",\"history\":[],\"family\":\"300\"}"
+    },
+    {
+      "label": "87-security-login",
+      "atUtc": "2026-12-27T18:49:50Z",
+      "method": "POST",
+      "path": "/action",
+      "form": {
+        "_action": "login",
+        "login": "boris"
+      },
+      "extraHeaders": null,
+      "httpStatus": 200,
+      "elapsedMs": 65.8,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nБорис\nВыйти\nСемья\nЛичный остаток 40\nСемейный 300\nACTIVE · Анна, Борис, Елена\nОткрыть мою покупку\nОбщая история\nНет операций\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "88-logout",
+      "atUtc": "2026-12-27T18:49:51Z",
+      "method": "POST",
+      "path": "/action",
+      "form": {
+        "_action": "logout"
+      },
+      "extraHeaders": null,
+      "httpStatus": 200,
+      "elapsedMs": 57.7,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nВойти\nАнна\nБорис\nЕлена\nВиктория\nПоддержка\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "89-after-logout",
+      "atUtc": "2026-12-27T18:49:51Z",
+      "method": "GET",
+      "path": "/api/me/group",
+      "form": null,
+      "extraHeaders": null,
+      "httpStatus": 401,
+      "elapsedMs": 60.2,
+      "text": "{\"code\":\"SESSION\",\"message\":\"Войдите\",\"requestId\":\"928129af-ea29-4509-af08-1eeee28ae505\"}"
+    },
+    {
+      "label": "90-reused-logged-out-session",
+      "atUtc": "2026-12-27T18:49:51Z",
+      "method": "GET",
+      "path": "/api/me/group",
+      "form": null,
+      "extraHeaders": null,
+      "httpStatus": 401,
+      "elapsedMs": 73.4,
+      "text": "{\"code\":\"SESSION\",\"message\":\"Войдите\",\"requestId\":\"fe6cb179-8c55-492a-8c0c-1afc22e5cf89\"}"
+    },
+    {
+      "label": "91-clear-support",
+      "atUtc": "2026-12-27T18:51:28Z",
+      "method": "POST",
+      "path": "/action",
+      "form": {
+        "_action": "login",
+        "login": "support"
+      },
+      "extraHeaders": null,
+      "httpStatus": 200,
+      "elapsedMs": 36.2,
+      "text": "Моя группа · Семья • Клуб\nСемья • Клуб\nСбросить демо\nМониторинг ↗\nМоя группа\nПоддержка\nВыйти\nЖурнал ошибок\nСемейное списание недоступно\n1798397391 · fe6cb179-8c55-492a-8c0c-1afc22e5cf89 · SESSION\n1798397391 · 928129af-ea29-4509-af08-1eeee28ae505 · SESSION\n1798397338 · 2e9b5daf-4686-4f9e-b5b3-77cb6621696e · FAMILY_UNAVAILABLE\n1798397338 · 34c03b20-910a-4610-a81d-09c1da30abd9 · FAMILY_UNAVAILABLE\n1798397338 · 76a4aed9-024f-40c5-8e02-16aa222ae0ba · FAMILY_UNAVAILABLE\nУчебный стенд · Только вымышленные данные\nВыйти из работы № 113"
+    },
+    {
+      "label": "92-clear-monitor-0",
+      "atUtc": "2026-12-27T18:51:28Z",
+      "method": "GET",
+      "path": "/monitor/data",
+      "form": null,
+      "extraHeaders": null,
+      "httpStatus": 200,
+      "elapsedMs": 40.4,
+      "text": "{\"code\":\"113\",\"title\":\"Моя группа\",\"brand\":\"Семья • Клуб\",\"at\":1798397488.397175,\"started\":true,\"rules\":[{\"title\":\"Ошибки списания\",\"unit\":\"событий\",\"limit\":3,\"op\":\">=\",\"rule\":\"Поддержка видит сигнал при 3 уникальных requestId с FAMILY_UNAVAILABLE или STORAGE_UNAVAILABLE за 5 минут. Недостаток баллов и ошибки прав исключены.\",\"clear\":\"Когда за последние 5 минут остаётся меньше трёх ошибок, сигнал снимается.\",\"alert\":\"Семейное списание недоступно\",\"steps\":[[0,0,false,\"Не хватает баллов, счётчик не меняется\"],[10,1,false,\"R1 · FAMILY_UNAVAILABLE\"],[20,1,false,\"Дубликат R1 исключён\"],[40,2,false,\"R2 · STORAGE_UNAVAILABLE\"],[60,3,true,\"R3 · FAMILY_UNAVAILABLE\"],[310,2,false,\"R1 вне окна\"]]}],\"hint\":\"У Бориса включите недоступность семейного модуля и запросите сумму больше личного остатка. Отдельно проверьте «Сбой до записи».\",\"source\":\"docs/runbook.md:75\",\"assumption\":\"\",\"errors\":[],\"cadence\":0,\"history\":[[1798397152.5590596,[[0,false]],[0,0,null]],[1798397155.554872,[[0,false]],[1,0,9.8]],[1798397158.5845582,[[0,false]],[1,0,9.8]],[1798397161.5889957,[[0,false]],[1,0,9.8]],[1798397164.592496,[[0,false]],[1,0,9.8]],[1798397170.6024716,[[0,false]],[1,0,9.8]],[1798397172.168306,[[0,false]],[1,0,9.8]],[1798397177.081337,[[0,false]],[2,0,68.5]],[1798397180.121562,[[0,false]],[2,0,68.5]],[1798397183.1492293,[[0,false]],[2,0,68.5]],[1798397186.7738132,[[0,false]],[2,0,68.5]],[1798397189.47061,[[0,false]],[3,0,68.5]],[1798397192.4765623,[[0,false]],[3,0,68.5]],[1798397195.5251167,[[0,false]],[3,0,68.5]],[1798397198.603717,[[0,false]],[3,0,68.5]],[1798397201.628914,[[0,false]],[3,0,68.5]],[1798397204.6318498,[[0,false]],[3,0,68.5]],[1798397210.6473348,[[0,false]],[3,0,68.5]],[1798397213.6528857,[[0,false]],[2,0,68.5]],[1798397216.6580124,[[0,false]],[2,0,68.5]],[1798397219.6659112,[[0,false]],[2,0,68.5]],[1798397222.768541,[[0,false]],[2,0,68.5]],[1798397226.2351172,[[0,false]],[2,0,68.5]],[1798397229.269821,[[0,false]],[2,0,68.5]],[1798397232.27459,[[0,false]],[1,0,10.5]],[1798397235.2996585,[[0,false]],[1,0,10.5]],[1798397237.3056674,[[0,false]],[17,0,197.1]],[1798397241.3067482,[[0,false]],[17,0,197.1]],[1798397244.403505,[[0,false]],[17,0,197.1]],[1798397247.4311762,[[0,false]],[16,0,197.1]],[1798397250.4339497,[[0,false]],[16,0,197.1]],[1798397253.4378417,[[0,false]],[16,0,197.1]],[1798397256.0950198,[[0,false]],[26,0,184.1]],[1798397259.469543,[[0,false]],[27,0,184.1]],[1798397262.4750166,[[0,false]],[27,0,184.1]],[1798397265.490266,[[0,false]],[27,0,184.1]],[1798397268.5023298,[[0,false]],[27,0,184.1]],[1798397271.50635,[[0,false]],[27,0,184.1]],[1798397274.5119529,[[0,false]],[27,0,184.1]],[1798397277.516979,[[0,false]],[27,0,184.1]],[1798397280.5201204,[[0,false]],[27,0,184.1]],[1798397282.0674922,[[0,false]],[27,0,184.1]],[1798397285.426676,[[0,false]],[28,0,184.1]],[1798397289.7898679,[[0,false]],[28,0,184.1]],[1798397292.7946694,[[0,false]],[28,0,184.1]],[1798397295.7972937,[[0,false]],[28,0,184.1]],[1798397300.5249445,[[0,false]],[24,0,184.1]],[1798397301.9595702,[[0,false]],[29,0,184.1]],[1798397302.50568,[[1,false]],[37,1,184.1]],[1798397302.688282,[[0,false]],[41,1,183.8]],[1798397302.97509,[[1,false]],[49,2,183.8]],[1798397304.0270102,[[0,false]],[63,3,183.8]],[1798397305.3148098,[[0,false]],[71,3,183.8]],[1798397307.8344834,[[0,false]],[73,3,183.8]],[1798397310.8385978,[[0,false]],[73,3,183.8]],[1798397313.9902196,[[0,false]],[73,3,183.8]],[1798397317.0652735,[[0,false]],[62,3,40.7]],[1798397320.0726318,[[0,false]],[62,3,40.7]],[1798397323.076826,[[0,false]],[62,3,40.7]],[1798397326.1689887,[[0,false]],[62,3,40.7]],[1798397329.179448,[[0,false]],[62,3,40.7]],[1798397332.1831863,[[0,false]],[62,3,40.7]],[1798397335.262468,[[0,false]],[63,3,183.8]],[1798397337.6073382,[[0,false]],[82,3,183.8]],[1798397337.646607,[[1,false]],[83,3,183.8]],[1798397337.7230227,[[2,false]],[84,4,183.8]],[1798397337.9050047,[[3,true]],[86,6,183.8]],[1798397341.252435,[[3,true]],[89,6,183.8]],[1798397344.3001854,[[3,true]],[88,6,183.8]],[1798397347.351317,[[3,true]],[88,6,183.8]],[1798397350.3581362,[[3,true]],[88,6,183.8]],[1798397353.3624504,[[3,true]],[88,6,183.8]],[1798397356.3743055,[[3,true]],[88,6,183.8]],[1798397359.3954813,[[3,true]],[88,6,183.8]],[1798397362.442204,[[3,true]],[64,5,41.9]],[1798397365.44954,[[3,true]],[27,3,205.6]],[1798397368.7495587,[[3,true]],[27,3,205.6]],[1798397371.8221622,[[3,true]],[27,3,205.6]],[1798397374.875864,[[3,true]],[27,3,205.6]],[1798397376.5470233,[[3,true]],[28,3,205.6]],[1798397379.475071,[[3,true]],[30,3,205.6]],[1798397384.276921,[[3,true]],[31,3,205.6]],[1798397387.3520563,[[3,true]],[31,3,205.6]],[1798397391.2711709,[[3,true]],[35,3,205.6]],[1798397393.3653526,[[3,true]],[36,3,205.6]],[1798397396.385464,[[3,true]],[33,3,53.7]],[1798397399.6135545,[[3,true]],[9,0,53.7]],[1798397402.644319,[[3,true]],[9,0,53.7]],[1798397405.6704473,[[3,true]],[9,0,53.7]],[1798397408.6777663,[[3,true]],[9,0,53.7]],[1798397411.686028,[[3,true]],[9,0,53.7]],[1798397414.6916142,[[3,true]],[9,0,53.7]],[1798397417.8248174,[[3,true]],[9,0,53.7]],[1798397421.30655,[[3,true]],[9,0,53.7]],[1798397424.3919356,[[3,true]],[9,0,53.7]],[1798397427.4062521,[[3,true]],[9,0,53.7]],[1798397430.5236554,[[3,true]],[9,0,53.7]],[1798397433.5588262,[[3,true]],[9,0,53.7]],[1798397436.563447,[[3,true]],[7,0,53.7]],[1798397439.577254,[[3,true]],[5,0,53.7]],[1798397442.9477117,[[3,true]],[5,0,53.7]],[1798397446.0075383,[[3,true]],[5,0,53.7]],[1798397449.0150054,[[3,true]],[5,0,53.7]],[1798397452.0207725,[[3,true]],[0,0,null]],[1798397455.109852,[[3,true]],[0,0,null]],[1798397458.383598,[[3,true]],[0,0,null]],[1798397461.5687099,[[3,true]],[0,0,null]],[1798397464.6274695,[[3,true]],[0,0,null]],[1798397467.6337583,[[3,true]],[0,0,null]],[1798397470.6368191,[[3,true]],[0,0,null]],[1798397473.767177,[[3,true]],[0,0,null]],[1798397479.792798,[[3,true]],[0,0,null]],[1798397482.79862,[[3,true]],[0,0,null]],[1798397485.8034704,[[3,true]],[0,0,null]],[1798397488.3580017,[[3,true]],[1,0,8.0]]],\"events\":[[1798397337.8178916,0,3,true,\"on\"],[1798397337.7230227,0,2,false,\"change\"],[1798397337.646607,0,1,false,\"change\"],[1798397303.0462894,0,0,false,\"change\"],[1798397302.7775056,0,1,false,\"change\"],[1798397302.5960987,0,0,false,\"change\"],[1798397302.0276885,0,1,false,\"change\"]]}"
+    },
+    {
+      "label": "92-clear-monitor-1",
+      "atUtc": "2026-12-27T18:51:58Z",
+      "method": "GET",
+      "path": "/monitor/data",
+      "form": null,
+      "extraHeaders": null,
+      "httpStatus": 200,
+      "elapsedMs": 178.8,
+      "text": "{\"code\":\"113\",\"title\":\"Моя группа\",\"brand\":\"Семья • Клуб\",\"at\":1798397518.6262956,\"started\":true,\"rules\":[{\"title\":\"Ошибки списания\",\"unit\":\"событий\",\"limit\":3,\"op\":\">=\",\"rule\":\"Поддержка видит сигнал при 3 уникальных requestId с FAMILY_UNAVAILABLE или STORAGE_UNAVAILABLE за 5 минут. Недостаток баллов и ошибки прав исключены.\",\"clear\":\"Когда за последние 5 минут остаётся меньше трёх ошибок, сигнал снимается.\",\"alert\":\"Семейное списание недоступно\",\"steps\":[[0,0,false,\"Не хватает баллов, счётчик не меняется\"],[10,1,false,\"R1 · FAMILY_UNAVAILABLE\"],[20,1,false,\"Дубликат R1 исключён\"],[40,2,false,\"R2 · STORAGE_UNAVAILABLE\"],[60,3,true,\"R3 · FAMILY_UNAVAILABLE\"],[310,2,false,\"R1 вне окна\"]]}],\"hint\":\"У Бориса включите недоступность семейного модуля и запросите сумму больше личного остатка. Отдельно проверьте «Сбой до записи».\",\"source\":\"docs/runbook.md:75\",\"assumption\":\"\",\"errors\":[],\"cadence\":0,\"history\":[[1798397152.5590596,[[0,false]],[0,0,null]],[1798397155.554872,[[0,false]],[1,0,9.8]],[1798397158.5845582,[[0,false]],[1,0,9.8]],[1798397161.5889957,[[0,false]],[1,0,9.8]],[1798397164.592496,[[0,false]],[1,0,9.8]],[1798397170.6024716,[[0,false]],[1,0,9.8]],[1798397172.168306,[[0,false]],[1,0,9.8]],[1798397177.081337,[[0,false]],[2,0,68.5]],[1798397180.121562,[[0,false]],[2,0,68.5]],[1798397183.1492293,[[0,false]],[2,0,68.5]],[1798397186.7738132,[[0,false]],[2,0,68.5]],[1798397189.47061,[[0,false]],[3,0,68.5]],[1798397192.4765623,[[0,false]],[3,0,68.5]],[1798397195.5251167,[[0,false]],[3,0,68.5]],[1798397198.603717,[[0,false]],[3,0,68.5]],[1798397201.628914,[[0,false]],[3,0,68.5]],[1798397204.6318498,[[0,false]],[3,0,68.5]],[1798397210.6473348,[[0,false]],[3,0,68.5]],[1798397213.6528857,[[0,false]],[2,0,68.5]],[1798397216.6580124,[[0,false]],[2,0,68.5]],[1798397219.6659112,[[0,false]],[2,0,68.5]],[1798397222.768541,[[0,false]],[2,0,68.5]],[1798397226.2351172,[[0,false]],[2,0,68.5]],[1798397229.269821,[[0,false]],[2,0,68.5]],[1798397232.27459,[[0,false]],[1,0,10.5]],[1798397235.2996585,[[0,false]],[1,0,10.5]],[1798397237.3056674,[[0,false]],[17,0,197.1]],[1798397241.3067482,[[0,false]],[17,0,197.1]],[1798397244.403505,[[0,false]],[17,0,197.1]],[1798397247.4311762,[[0,false]],[16,0,197.1]],[1798397250.4339497,[[0,false]],[16,0,197.1]],[1798397253.4378417,[[0,false]],[16,0,197.1]],[1798397256.0950198,[[0,false]],[26,0,184.1]],[1798397259.469543,[[0,false]],[27,0,184.1]],[1798397262.4750166,[[0,false]],[27,0,184.1]],[1798397265.490266,[[0,false]],[27,0,184.1]],[1798397268.5023298,[[0,false]],[27,0,184.1]],[1798397271.50635,[[0,false]],[27,0,184.1]],[1798397274.5119529,[[0,false]],[27,0,184.1]],[1798397277.516979,[[0,false]],[27,0,184.1]],[1798397280.5201204,[[0,false]],[27,0,184.1]],[1798397282.0674922,[[0,false]],[27,0,184.1]],[1798397285.426676,[[0,false]],[28,0,184.1]],[1798397289.7898679,[[0,false]],[28,0,184.1]],[1798397292.7946694,[[0,false]],[28,0,184.1]],[1798397295.7972937,[[0,false]],[28,0,184.1]],[1798397300.5249445,[[0,false]],[24,0,184.1]],[1798397301.9595702,[[0,false]],[29,0,184.1]],[1798397302.50568,[[1,false]],[37,1,184.1]],[1798397302.688282,[[0,false]],[41,1,183.8]],[1798397302.97509,[[1,false]],[49,2,183.8]],[1798397304.0270102,[[0,false]],[63,3,183.8]],[1798397305.3148098,[[0,false]],[71,3,183.8]],[1798397307.8344834,[[0,false]],[73,3,183.8]],[1798397310.8385978,[[0,false]],[73,3,183.8]],[1798397313.9902196,[[0,false]],[73,3,183.8]],[1798397317.0652735,[[0,false]],[62,3,40.7]],[1798397320.0726318,[[0,false]],[62,3,40.7]],[1798397323.076826,[[0,false]],[62,3,40.7]],[1798397326.1689887,[[0,false]],[62,3,40.7]],[1798397329.179448,[[0,false]],[62,3,40.7]],[1798397332.1831863,[[0,false]],[62,3,40.7]],[1798397335.262468,[[0,false]],[63,3,183.8]],[1798397337.6073382,[[0,false]],[82,3,183.8]],[1798397337.646607,[[1,false]],[83,3,183.8]],[1798397337.7230227,[[2,false]],[84,4,183.8]],[1798397337.9050047,[[3,true]],[86,6,183.8]],[1798397341.252435,[[3,true]],[89,6,183.8]],[1798397344.3001854,[[3,true]],[88,6,183.8]],[1798397347.351317,[[3,true]],[88,6,183.8]],[1798397350.3581362,[[3,true]],[88,6,183.8]],[1798397353.3624504,[[3,true]],[88,6,183.8]],[1798397356.3743055,[[3,true]],[88,6,183.8]],[1798397359.3954813,[[3,true]],[88,6,183.8]],[1798397362.442204,[[3,true]],[64,5,41.9]],[1798397365.44954,[[3,true]],[27,3,205.6]],[1798397368.7495587,[[3,true]],[27,3,205.6]],[1798397371.8221622,[[3,true]],[27,3,205.6]],[1798397374.875864,[[3,true]],[27,3,205.6]],[1798397376.5470233,[[3,true]],[28,3,205.6]],[1798397379.475071,[[3,true]],[30,3,205.6]],[1798397384.276921,[[3,true]],[31,3,205.6]],[1798397387.3520563,[[3,true]],[31,3,205.6]],[1798397391.2711709,[[3,true]],[35,3,205.6]],[1798397393.3653526,[[3,true]],[36,3,205.6]],[1798397396.385464,[[3,true]],[33,3,53.7]],[1798397399.6135545,[[3,true]],[9,0,53.7]],[1798397402.644319,[[3,true]],[9,0,53.7]],[1798397405.6704473,[[3,true]],[9,0,53.7]],[1798397408.6777663,[[3,true]],[9,0,53.7]],[1798397411.686028,[[3,true]],[9,0,53.7]],[1798397414.6916142,[[3,true]],[9,0,53.7]],[1798397417.8248174,[[3,true]],[9,0,53.7]],[1798397421.30655,[[3,true]],[9,0,53.7]],[1798397424.3919356,[[3,true]],[9,0,53.7]],[1798397427.4062521,[[3,true]],[9,0,53.7]],[1798397430.5236554,[[3,true]],[9,0,53.7]],[1798397433.5588262,[[3,true]],[9,0,53.7]],[1798397436.563447,[[3,true]],[7,0,53.7]],[1798397439.577254,[[3,true]],[5,0,53.7]],[1798397442.9477117,[[3,true]],[5,0,53.7]],[1798397446.0075383,[[3,true]],[5,0,53.7]],[1798397449.0150054,[[3,true]],[5,0,53.7]],[1798397452.0207725,[[3,true]],[0,0,null]],[1798397455.109852,[[3,true]],[0,0,null]],[1798397458.383598,[[3,true]],[0,0,null]],[1798397461.5687099,[[3,true]],[0,0,null]],[1798397464.6274695,[[3,true]],[0,0,null]],[1798397467.6337583,[[3,true]],[0,0,null]],[1798397470.6368191,[[3,true]],[0,0,null]],[1798397473.767177,[[3,true]],[0,0,null]],[1798397479.792798,[[3,true]],[0,0,null]],[1798397482.79862,[[3,true]],[0,0,null]],[1798397485.8034704,[[3,true]],[0,0,null]],[1798397488.3580017,[[3,true]],[1,0,8.0]],[1798397491.8096423,[[3,true]],[3,0,11.1]],[1798397494.8149388,[[3,true]],[3,0,11.1]],[1798397497.8196876,[[3,true]],[3,0,11.1]],[1798397500.8265526,[[3,true]],[3,0,11.1]],[1798397503.8303616,[[3,true]],[3,0,11.1]],[1798397506.833352,[[3,true]],[3,0,11.1]],[1798397510.060691,[[3,true]],[3,0,11.1]],[1798397513.086808,[[3,true]],[3,0,11.1]],[1798397516.1069996,[[3,true]],[3,0,11.1]],[1798397518.6033175,[[3,true]],[3,0,11.1]]],\"events\":[[1798397337.8178916,0,3,true,\"on\"],[1798397337.7230227,0,2,false,\"change\"],[1798397337.646607,0,1,false,\"change\"],[1798397303.0462894,0,0,false,\"change\"],[1798397302.7775056,0,1,false,\"change\"],[1798397302.5960987,0,0,false,\"change\"],[1798397302.0276885,0,1,false,\"change\"]]}"
+    },
+    {
+      "label": "92-clear-monitor-2",
+      "atUtc": "2026-12-27T18:52:28Z",
+      "method": "GET",
+      "path": "/monitor/data",
+      "form": null,
+      "extraHeaders": null,
+      "httpStatus": 200,
+      "elapsedMs": 98.2,
+      "text": "{\"code\":\"113\",\"title\":\"Моя группа\",\"brand\":\"Семья • Клуб\",\"at\":1798397548.7483385,\"started\":true,\"rules\":[{\"title\":\"Ошибки списания\",\"unit\":\"событий\",\"limit\":3,\"op\":\">=\",\"rule\":\"Поддержка видит сигнал при 3 уникальных requestId с FAMILY_UNAVAILABLE или STORAGE_UNAVAILABLE за 5 минут. Недостаток баллов и ошибки прав исключены.\",\"clear\":\"Когда за последние 5 минут остаётся меньше трёх ошибок, сигнал снимается.\",\"alert\":\"Семейное списание недоступно\",\"steps\":[[0,0,false,\"Не хватает баллов, счётчик не меняется\"],[10,1,false,\"R1 · FAMILY_UNAVAILABLE\"],[20,1,false,\"Дубликат R1 исключён\"],[40,2,false,\"R2 · STORAGE_UNAVAILABLE\"],[60,3,true,\"R3 · FAMILY_UNAVAILABLE\"],[310,2,false,\"R1 вне окна\"]]}],\"hint\":\"У Бориса включите недоступность семейного модуля и запросите сумму больше личного остатка. Отдельно проверьте «Сбой до записи».\",\"source\":\"docs/runbook.md:75\",\"assumption\":\"\",\"errors\":[],\"cadence\":0,\"history\":[[1798397152.5590596,[[0,false]],[0,0,null]],[1798397155.554872,[[0,false]],[1,0,9.8]],[1798397158.5845582,[[0,false]],[1,0,9.8]],[1798397161.5889957,[[0,false]],[1,0,9.8]],[1798397164.592496,[[0,false]],[1,0,9.8]],[1798397170.6024716,[[0,false]],[1,0,9.8]],[1798397172.168306,[[0,false]],[1,0,9.8]],[1798397177.081337,[[0,false]],[2,0,68.5]],[1798397180.121562,[[0,false]],[2,0,68.5]],[1798397183.1492293,[[0,false]],[2,0,68.5]],[1798397186.7738132,[[0,false]],[2,0,68.5]],[1798397189.47061,[[0,false]],[3,0,68.5]],[1798397192.4765623,[[0,false]],[3,0,68.5]],[1798397195.5251167,[[0,false]],[3,0,68.5]],[1798397198.603717,[[0,false]],[3,0,68.5]],[1798397201.628914,[[0,false]],[3,0,68.5]],[1798397204.6318498,[[0,false]],[3,0,68.5]],[1798397210.6473348,[[0,false]],[3,0,68.5]],[1798397213.6528857,[[0,false]],[2,0,68.5]],[1798397216.6580124,[[0,false]],[2,0,68.5]],[1798397219.6659112,[[0,false]],[2,0,68.5]],[1798397222.768541,[[0,false]],[2,0,68.5]],[1798397226.2351172,[[0,false]],[2,0,68.5]],[1798397229.269821,[[0,false]],[2,0,68.5]],[1798397232.27459,[[0,false]],[1,0,10.5]],[1798397235.2996585,[[0,false]],[1,0,10.5]],[1798397237.3056674,[[0,false]],[17,0,197.1]],[1798397241.3067482,[[0,false]],[17,0,197.1]],[1798397244.403505,[[0,false]],[17,0,197.1]],[1798397247.4311762,[[0,false]],[16,0,197.1]],[1798397250.4339497,[[0,false]],[16,0,197.1]],[1798397253.4378417,[[0,false]],[16,0,197.1]],[1798397256.0950198,[[0,false]],[26,0,184.1]],[1798397259.469543,[[0,false]],[27,0,184.1]],[1798397262.4750166,[[0,false]],[27,0,184.1]],[1798397265.490266,[[0,false]],[27,0,184.1]],[1798397268.5023298,[[0,false]],[27,0,184.1]],[1798397271.50635,[[0,false]],[27,0,184.1]],[1798397274.5119529,[[0,false]],[27,0,184.1]],[1798397277.516979,[[0,false]],[27,0,184.1]],[1798397280.5201204,[[0,false]],[27,0,184.1]],[1798397282.0674922,[[0,false]],[27,0,184.1]],[1798397285.426676,[[0,false]],[28,0,184.1]],[1798397289.7898679,[[0,false]],[28,0,184.1]],[1798397292.7946694,[[0,false]],[28,0,184.1]],[1798397295.7972937,[[0,false]],[28,0,184.1]],[1798397300.5249445,[[0,false]],[24,0,184.1]],[1798397301.9595702,[[0,false]],[29,0,184.1]],[1798397302.50568,[[1,false]],[37,1,184.1]],[1798397302.688282,[[0,false]],[41,1,183.8]],[1798397302.97509,[[1,false]],[49,2,183.8]],[1798397304.0270102,[[0,false]],[63,3,183.8]],[1798397305.3148098,[[0,false]],[71,3,183.8]],[1798397307.8344834,[[0,false]],[73,3,183.8]],[1798397310.8385978,[[0,false]],[73,3,183.8]],[1798397313.9902196,[[0,false]],[73,3,183.8]],[1798397317.0652735,[[0,false]],[62,3,40.7]],[1798397320.0726318,[[0,false]],[62,3,40.7]],[1798397323.076826,[[0,false]],[62,3,40.7]],[1798397326.1689887,[[0,false]],[62,3,40.7]],[1798397329.179448,[[0,false]],[62,3,40.7]],[1798397332.1831863,[[0,false]],[62,3,40.7]],[1798397335.262468,[[0,false]],[63,3,183.8]],[1798397337.6073382,[[0,false]],[82,3,183.8]],[1798397337.646607,[[1,false]],[83,3,183.8]],[1798397337.7230227,[[2,false]],[84,4,183.8]],[1798397337.9050047,[[3,true]],[86,6,183.8]],[1798397341.252435,[[3,true]],[89,6,183.8]],[1798397344.3001854,[[3,true]],[88,6,183.8]],[1798397347.351317,[[3,true]],[88,6,183.8]],[1798397350.3581362,[[3,true]],[88,6,183.8]],[1798397353.3624504,[[3,true]],[88,6,183.8]],[1798397356.3743055,[[3,true]],[88,6,183.8]],[1798397359.3954813,[[3,true]],[88,6,183.8]],[1798397362.442204,[[3,true]],[64,5,41.9]],[1798397365.44954,[[3,true]],[27,3,205.6]],[1798397368.7495587,[[3,true]],[27,3,205.6]],[1798397371.8221622,[[3,true]],[27,3,205.6]],[1798397374.875864,[[3,true]],[27,3,205.6]],[1798397376.5470233,[[3,true]],[28,3,205.6]],[1798397379.475071,[[3,true]],[30,3,205.6]],[1798397384.276921,[[3,true]],[31,3,205.6]],[1798397387.3520563,[[3,true]],[31,3,205.6]],[1798397391.2711709,[[3,true]],[35,3,205.6]],[1798397393.3653526,[[3,true]],[36,3,205.6]],[1798397396.385464,[[3,true]],[33,3,53.7]],[1798397399.6135545,[[3,true]],[9,0,53.7]],[1798397402.644319,[[3,true]],[9,0,53.7]],[1798397405.6704473,[[3,true]],[9,0,53.7]],[1798397408.6777663,[[3,true]],[9,0,53.7]],[1798397411.686028,[[3,true]],[9,0,53.7]],[1798397414.6916142,[[3,true]],[9,0,53.7]],[1798397417.8248174,[[3,true]],[9,0,53.7]],[1798397421.30655,[[3,true]],[9,0,53.7]],[1798397424.3919356,[[3,true]],[9,0,53.7]],[1798397427.4062521,[[3,true]],[9,0,53.7]],[1798397430.5236554,[[3,true]],[9,0,53.7]],[1798397433.5588262,[[3,true]],[9,0,53.7]],[1798397436.563447,[[3,true]],[7,0,53.7]],[1798397439.577254,[[3,true]],[5,0,53.7]],[1798397442.9477117,[[3,true]],[5,0,53.7]],[1798397446.0075383,[[3,true]],[5,0,53.7]],[1798397449.0150054,[[3,true]],[5,0,53.7]],[1798397452.0207725,[[3,true]],[0,0,null]],[1798397455.109852,[[3,true]],[0,0,null]],[1798397458.383598,[[3,true]],[0,0,null]],[1798397461.5687099,[[3,true]],[0,0,null]],[1798397464.6274695,[[3,true]],[0,0,null]],[1798397467.6337583,[[3,true]],[0,0,null]],[1798397470.6368191,[[3,true]],[0,0,null]],[1798397473.767177,[[3,true]],[0,0,null]],[1798397479.792798,[[3,true]],[0,0,null]],[1798397482.79862,[[3,true]],[0,0,null]],[1798397485.8034704,[[3,true]],[0,0,null]],[1798397488.3580017,[[3,true]],[1,0,8.0]],[1798397491.8096423,[[3,true]],[3,0,11.1]],[1798397494.8149388,[[3,true]],[3,0,11.1]],[1798397497.8196876,[[3,true]],[3,0,11.1]],[1798397500.8265526,[[3,true]],[3,0,11.1]],[1798397503.8303616,[[3,true]],[3,0,11.1]],[1798397506.833352,[[3,true]],[3,0,11.1]],[1798397510.060691,[[3,true]],[3,0,11.1]],[1798397513.086808,[[3,true]],[3,0,11.1]],[1798397516.1069996,[[3,true]],[3,0,11.1]],[1798397518.6033175,[[3,true]],[3,0,11.1]],[1798397522.1160626,[[3,true]],[4,0,11.1]],[1798397525.5899541,[[3,true]],[4,0,11.1]],[1798397528.6674142,[[3,true]],[4,0,11.1]],[1798397531.671101,[[3,true]],[4,0,11.1]],[1798397534.6739633,[[3,true]],[4,0,11.1]],[1798397537.6793497,[[3,true]],[4,0,11.1]],[1798397540.688108,[[3,true]],[4,0,11.1]],[1798397543.6925101,[[3,true]],[4,0,11.1]],[1798397546.6977992,[[3,true]],[4,0,11.1]],[1798397548.746661,[[3,true]],[1,0,8.0]]],\"events\":[[1798397337.8178916,0,3,true,\"on\"],[1798397337.7230227,0,2,false,\"change\"],[1798397337.646607,0,1,false,\"change\"],[1798397303.0462894,0,0,false,\"change\"],[1798397302.7775056,0,1,false,\"change\"],[1798397302.5960987,0,0,false,\"change\"],[1798397302.0276885,0,1,false,\"change\"]]}"
+    },
+    {
+      "label": "92-clear-monitor-3",
+      "atUtc": "2026-12-27T18:52:58Z",
+      "method": "GET",
+      "path": "/monitor/data",
+      "form": null,
+      "extraHeaders": null,
+      "httpStatus": 200,
+      "elapsedMs": 33.2,
+      "text": "{\"code\":\"113\",\"title\":\"Моя группа\",\"brand\":\"Семья • Клуб\",\"at\":1798397578.8827486,\"started\":true,\"rules\":[{\"title\":\"Ошибки списания\",\"unit\":\"событий\",\"limit\":3,\"op\":\">=\",\"rule\":\"Поддержка видит сигнал при 3 уникальных requestId с FAMILY_UNAVAILABLE или STORAGE_UNAVAILABLE за 5 минут. Недостаток баллов и ошибки прав исключены.\",\"clear\":\"Когда за последние 5 минут остаётся меньше трёх ошибок, сигнал снимается.\",\"alert\":\"Семейное списание недоступно\",\"steps\":[[0,0,false,\"Не хватает баллов, счётчик не меняется\"],[10,1,false,\"R1 · FAMILY_UNAVAILABLE\"],[20,1,false,\"Дубликат R1 исключён\"],[40,2,false,\"R2 · STORAGE_UNAVAILABLE\"],[60,3,true,\"R3 · FAMILY_UNAVAILABLE\"],[310,2,false,\"R1 вне окна\"]]}],\"hint\":\"У Бориса включите недоступность семейного модуля и запросите сумму больше личного остатка. Отдельно проверьте «Сбой до записи».\",\"source\":\"docs/runbook.md:75\",\"assumption\":\"\",\"errors\":[],\"cadence\":0,\"history\":[[1798397152.5590596,[[0,false]],[0,0,null]],[1798397155.554872,[[0,false]],[1,0,9.8]],[1798397158.5845582,[[0,false]],[1,0,9.8]],[1798397161.5889957,[[0,false]],[1,0,9.8]],[1798397164.592496,[[0,false]],[1,0,9.8]],[1798397170.6024716,[[0,false]],[1,0,9.8]],[1798397172.168306,[[0,false]],[1,0,9.8]],[1798397177.081337,[[0,false]],[2,0,68.5]],[1798397180.121562,[[0,false]],[2,0,68.5]],[1798397183.1492293,[[0,false]],[2,0,68.5]],[1798397186.7738132,[[0,false]],[2,0,68.5]],[1798397189.47061,[[0,false]],[3,0,68.5]],[1798397192.4765623,[[0,false]],[3,0,68.5]],[1798397195.5251167,[[0,false]],[3,0,68.5]],[1798397198.603717,[[0,false]],[3,0,68.5]],[1798397201.628914,[[0,false]],[3,0,68.5]],[1798397204.6318498,[[0,false]],[3,0,68.5]],[1798397210.6473348,[[0,false]],[3,0,68.5]],[1798397213.6528857,[[0,false]],[2,0,68.5]],[1798397216.6580124,[[0,false]],[2,0,68.5]],[1798397219.6659112,[[0,false]],[2,0,68.5]],[1798397222.768541,[[0,false]],[2,0,68.5]],[1798397226.2351172,[[0,false]],[2,0,68.5]],[1798397229.269821,[[0,false]],[2,0,68.5]],[1798397232.27459,[[0,false]],[1,0,10.5]],[1798397235.2996585,[[0,false]],[1,0,10.5]],[1798397237.3056674,[[0,false]],[17,0,197.1]],[1798397241.3067482,[[0,false]],[17,0,197.1]],[1798397244.403505,[[0,false]],[17,0,197.1]],[1798397247.4311762,[[0,false]],[16,0,197.1]],[1798397250.4339497,[[0,false]],[16,0,197.1]],[1798397253.4378417,[[0,false]],[16,0,197.1]],[1798397256.0950198,[[0,false]],[26,0,184.1]],[1798397259.469543,[[0,false]],[27,0,184.1]],[1798397262.4750166,[[0,false]],[27,0,184.1]],[1798397265.490266,[[0,false]],[27,0,184.1]],[1798397268.5023298,[[0,false]],[27,0,184.1]],[1798397271.50635,[[0,false]],[27,0,184.1]],[1798397274.5119529,[[0,false]],[27,0,184.1]],[1798397277.516979,[[0,false]],[27,0,184.1]],[1798397280.5201204,[[0,false]],[27,0,184.1]],[1798397282.0674922,[[0,false]],[27,0,184.1]],[1798397285.426676,[[0,false]],[28,0,184.1]],[1798397289.7898679,[[0,false]],[28,0,184.1]],[1798397292.7946694,[[0,false]],[28,0,184.1]],[1798397295.7972937,[[0,false]],[28,0,184.1]],[1798397300.5249445,[[0,false]],[24,0,184.1]],[1798397301.9595702,[[0,false]],[29,0,184.1]],[1798397302.50568,[[1,false]],[37,1,184.1]],[1798397302.688282,[[0,false]],[41,1,183.8]],[1798397302.97509,[[1,false]],[49,2,183.8]],[1798397304.0270102,[[0,false]],[63,3,183.8]],[1798397305.3148098,[[0,false]],[71,3,183.8]],[1798397307.8344834,[[0,false]],[73,3,183.8]],[1798397310.8385978,[[0,false]],[73,3,183.8]],[1798397313.9902196,[[0,false]],[73,3,183.8]],[1798397317.0652735,[[0,false]],[62,3,40.7]],[1798397320.0726318,[[0,false]],[62,3,40.7]],[1798397323.076826,[[0,false]],[62,3,40.7]],[1798397326.1689887,[[0,false]],[62,3,40.7]],[1798397329.179448,[[0,false]],[62,3,40.7]],[1798397332.1831863,[[0,false]],[62,3,40.7]],[1798397335.262468,[[0,false]],[63,3,183.8]],[1798397337.6073382,[[0,false]],[82,3,183.8]],[1798397337.646607,[[1,false]],[83,3,183.8]],[1798397337.7230227,[[2,false]],[84,4,183.8]],[1798397337.9050047,[[3,true]],[86,6,183.8]],[1798397341.252435,[[3,true]],[89,6,183.8]],[1798397344.3001854,[[3,true]],[88,6,183.8]],[1798397347.351317,[[3,true]],[88,6,183.8]],[1798397350.3581362,[[3,true]],[88,6,183.8]],[1798397353.3624504,[[3,true]],[88,6,183.8]],[1798397356.3743055,[[3,true]],[88,6,183.8]],[1798397359.3954813,[[3,true]],[88,6,183.8]],[1798397362.442204,[[3,true]],[64,5,41.9]],[1798397365.44954,[[3,true]],[27,3,205.6]],[1798397368.7495587,[[3,true]],[27,3,205.6]],[1798397371.8221622,[[3,true]],[27,3,205.6]],[1798397374.875864,[[3,true]],[27,3,205.6]],[1798397376.5470233,[[3,true]],[28,3,205.6]],[1798397379.475071,[[3,true]],[30,3,205.6]],[1798397384.276921,[[3,true]],[31,3,205.6]],[1798397387.3520563,[[3,true]],[31,3,205.6]],[1798397391.2711709,[[3,true]],[35,3,205.6]],[1798397393.3653526,[[3,true]],[36,3,205.6]],[1798397396.385464,[[3,true]],[33,3,53.7]],[1798397399.6135545,[[3,true]],[9,0,53.7]],[1798397402.644319,[[3,true]],[9,0,53.7]],[1798397405.6704473,[[3,true]],[9,0,53.7]],[1798397408.6777663,[[3,true]],[9,0,53.7]],[1798397411.686028,[[3,true]],[9,0,53.7]],[1798397414.6916142,[[3,true]],[9,0,53.7]],[1798397417.8248174,[[3,true]],[9,0,53.7]],[1798397421.30655,[[3,true]],[9,0,53.7]],[1798397424.3919356,[[3,true]],[9,0,53.7]],[1798397427.4062521,[[3,true]],[9,0,53.7]],[1798397430.5236554,[[3,true]],[9,0,53.7]],[1798397433.5588262,[[3,true]],[9,0,53.7]],[1798397436.563447,[[3,true]],[7,0,53.7]],[1798397439.577254,[[3,true]],[5,0,53.7]],[1798397442.9477117,[[3,true]],[5,0,53.7]],[1798397446.0075383,[[3,true]],[5,0,53.7]],[1798397449.0150054,[[3,true]],[5,0,53.7]],[1798397452.0207725,[[3,true]],[0,0,null]],[1798397455.109852,[[3,true]],[0,0,null]],[1798397458.383598,[[3,true]],[0,0,null]],[1798397461.5687099,[[3,true]],[0,0,null]],[1798397464.6274695,[[3,true]],[0,0,null]],[1798397467.6337583,[[3,true]],[0,0,null]],[1798397470.6368191,[[3,true]],[0,0,null]],[1798397473.767177,[[3,true]],[0,0,null]],[1798397479.792798,[[3,true]],[0,0,null]],[1798397482.79862,[[3,true]],[0,0,null]],[1798397485.8034704,[[3,true]],[0,0,null]],[1798397488.3580017,[[3,true]],[1,0,8.0]],[1798397491.8096423,[[3,true]],[3,0,11.1]],[1798397494.8149388,[[3,true]],[3,0,11.1]],[1798397497.8196876,[[3,true]],[3,0,11.1]],[1798397500.8265526,[[3,true]],[3,0,11.1]],[1798397503.8303616,[[3,true]],[3,0,11.1]],[1798397506.833352,[[3,true]],[3,0,11.1]],[1798397510.060691,[[3,true]],[3,0,11.1]],[1798397513.086808,[[3,true]],[3,0,11.1]],[1798397516.1069996,[[3,true]],[3,0,11.1]],[1798397518.6033175,[[3,true]],[3,0,11.1]],[1798397522.1160626,[[3,true]],[4,0,11.1]],[1798397525.5899541,[[3,true]],[4,0,11.1]],[1798397528.6674142,[[3,true]],[4,0,11.1]],[1798397531.671101,[[3,true]],[4,0,11.1]],[1798397534.6739633,[[3,true]],[4,0,11.1]],[1798397537.6793497,[[3,true]],[4,0,11.1]],[1798397540.688108,[[3,true]],[4,0,11.1]],[1798397543.6925101,[[3,true]],[4,0,11.1]],[1798397546.6977992,[[3,true]],[4,0,11.1]],[1798397548.746661,[[3,true]],[1,0,8.0]],[1798397552.7590263,[[3,true]],[2,0,8.0]],[1798397555.7645507,[[3,true]],[2,0,8.0]],[1798397558.769555,[[3,true]],[2,0,8.0]],[1798397561.7733536,[[3,true]],[2,0,8.0]],[1798397564.7800877,[[3,true]],[2,0,8.0]],[1798397570.807853,[[3,true]],[2,0,8.0]],[1798397573.8115015,[[3,true]],[2,0,8.0]],[1798397576.8990862,[[3,true]],[2,0,8.0]],[1798397578.8822129,[[3,true]],[1,0,5.8]]],\"events\":[[1798397337.8178916,0,3,true,\"on\"],[1798397337.7230227,0,2,false,\"change\"],[1798397337.646607,0,1,false,\"change\"],[1798397303.0462894,0,0,false,\"change\"],[1798397302.7775056,0,1,false,\"change\"],[1798397302.5960987,0,0,false,\"change\"],[1798397302.0276885,0,1,false,\"change\"]]}"
+    },
+    {
+      "label": "92-clear-monitor-4",
+      "atUtc": "2026-12-27T18:53:28Z",
+      "method": "GET",
+      "path": "/monitor/data",
+      "form": null,
+      "extraHeaders": null,
+      "httpStatus": 200,
+      "elapsedMs": 81.1,
+      "text": "{\"code\":\"113\",\"title\":\"Моя группа\",\"brand\":\"Семья • Клуб\",\"at\":1798397609.0084667,\"started\":true,\"rules\":[{\"title\":\"Ошибки списания\",\"unit\":\"событий\",\"limit\":3,\"op\":\">=\",\"rule\":\"Поддержка видит сигнал при 3 уникальных requestId с FAMILY_UNAVAILABLE или STORAGE_UNAVAILABLE за 5 минут. Недостаток баллов и ошибки прав исключены.\",\"clear\":\"Когда за последние 5 минут остаётся меньше трёх ошибок, сигнал снимается.\",\"alert\":\"Семейное списание недоступно\",\"steps\":[[0,0,false,\"Не хватает баллов, счётчик не меняется\"],[10,1,false,\"R1 · FAMILY_UNAVAILABLE\"],[20,1,false,\"Дубликат R1 исключён\"],[40,2,false,\"R2 · STORAGE_UNAVAILABLE\"],[60,3,true,\"R3 · FAMILY_UNAVAILABLE\"],[310,2,false,\"R1 вне окна\"]]}],\"hint\":\"У Бориса включите недоступность семейного модуля и запросите сумму больше личного остатка. Отдельно проверьте «Сбой до записи».\",\"source\":\"docs/runbook.md:75\",\"assumption\":\"\",\"errors\":[],\"cadence\":0,\"history\":[[1798397152.5590596,[[0,false]],[0,0,null]],[1798397155.554872,[[0,false]],[1,0,9.8]],[1798397158.5845582,[[0,false]],[1,0,9.8]],[1798397161.5889957,[[0,false]],[1,0,9.8]],[1798397164.592496,[[0,false]],[1,0,9.8]],[1798397170.6024716,[[0,false]],[1,0,9.8]],[1798397172.168306,[[0,false]],[1,0,9.8]],[1798397177.081337,[[0,false]],[2,0,68.5]],[1798397180.121562,[[0,false]],[2,0,68.5]],[1798397183.1492293,[[0,false]],[2,0,68.5]],[1798397186.7738132,[[0,false]],[2,0,68.5]],[1798397189.47061,[[0,false]],[3,0,68.5]],[1798397192.4765623,[[0,false]],[3,0,68.5]],[1798397195.5251167,[[0,false]],[3,0,68.5]],[1798397198.603717,[[0,false]],[3,0,68.5]],[1798397201.628914,[[0,false]],[3,0,68.5]],[1798397204.6318498,[[0,false]],[3,0,68.5]],[1798397210.6473348,[[0,false]],[3,0,68.5]],[1798397213.6528857,[[0,false]],[2,0,68.5]],[1798397216.6580124,[[0,false]],[2,0,68.5]],[1798397219.6659112,[[0,false]],[2,0,68.5]],[1798397222.768541,[[0,false]],[2,0,68.5]],[1798397226.2351172,[[0,false]],[2,0,68.5]],[1798397229.269821,[[0,false]],[2,0,68.5]],[1798397232.27459,[[0,false]],[1,0,10.5]],[1798397235.2996585,[[0,false]],[1,0,10.5]],[1798397237.3056674,[[0,false]],[17,0,197.1]],[1798397241.3067482,[[0,false]],[17,0,197.1]],[1798397244.403505,[[0,false]],[17,0,197.1]],[1798397247.4311762,[[0,false]],[16,0,197.1]],[1798397250.4339497,[[0,false]],[16,0,197.1]],[1798397253.4378417,[[0,false]],[16,0,197.1]],[1798397256.0950198,[[0,false]],[26,0,184.1]],[1798397259.469543,[[0,false]],[27,0,184.1]],[1798397262.4750166,[[0,false]],[27,0,184.1]],[1798397265.490266,[[0,false]],[27,0,184.1]],[1798397268.5023298,[[0,false]],[27,0,184.1]],[1798397271.50635,[[0,false]],[27,0,184.1]],[1798397274.5119529,[[0,false]],[27,0,184.1]],[1798397277.516979,[[0,false]],[27,0,184.1]],[1798397280.5201204,[[0,false]],[27,0,184.1]],[1798397282.0674922,[[0,false]],[27,0,184.1]],[1798397285.426676,[[0,false]],[28,0,184.1]],[1798397289.7898679,[[0,false]],[28,0,184.1]],[1798397292.7946694,[[0,false]],[28,0,184.1]],[1798397295.7972937,[[0,false]],[28,0,184.1]],[1798397300.5249445,[[0,false]],[24,0,184.1]],[1798397301.9595702,[[0,false]],[29,0,184.1]],[1798397302.50568,[[1,false]],[37,1,184.1]],[1798397302.688282,[[0,false]],[41,1,183.8]],[1798397302.97509,[[1,false]],[49,2,183.8]],[1798397304.0270102,[[0,false]],[63,3,183.8]],[1798397305.3148098,[[0,false]],[71,3,183.8]],[1798397307.8344834,[[0,false]],[73,3,183.8]],[1798397310.8385978,[[0,false]],[73,3,183.8]],[1798397313.9902196,[[0,false]],[73,3,183.8]],[1798397317.0652735,[[0,false]],[62,3,40.7]],[1798397320.0726318,[[0,false]],[62,3,40.7]],[1798397323.076826,[[0,false]],[62,3,40.7]],[1798397326.1689887,[[0,false]],[62,3,40.7]],[1798397329.179448,[[0,false]],[62,3,40.7]],[1798397332.1831863,[[0,false]],[62,3,40.7]],[1798397335.262468,[[0,false]],[63,3,183.8]],[1798397337.6073382,[[0,false]],[82,3,183.8]],[1798397337.646607,[[1,false]],[83,3,183.8]],[1798397337.7230227,[[2,false]],[84,4,183.8]],[1798397337.9050047,[[3,true]],[86,6,183.8]],[1798397341.252435,[[3,true]],[89,6,183.8]],[1798397344.3001854,[[3,true]],[88,6,183.8]],[1798397347.351317,[[3,true]],[88,6,183.8]],[1798397350.3581362,[[3,true]],[88,6,183.8]],[1798397353.3624504,[[3,true]],[88,6,183.8]],[1798397356.3743055,[[3,true]],[88,6,183.8]],[1798397359.3954813,[[3,true]],[88,6,183.8]],[1798397362.442204,[[3,true]],[64,5,41.9]],[1798397365.44954,[[3,true]],[27,3,205.6]],[1798397368.7495587,[[3,true]],[27,3,205.6]],[1798397371.8221622,[[3,true]],[27,3,205.6]],[1798397374.875864,[[3,true]],[27,3,205.6]],[1798397376.5470233,[[3,true]],[28,3,205.6]],[1798397379.475071,[[3,true]],[30,3,205.6]],[1798397384.276921,[[3,true]],[31,3,205.6]],[1798397387.3520563,[[3,true]],[31,3,205.6]],[1798397391.2711709,[[3,true]],[35,3,205.6]],[1798397393.3653526,[[3,true]],[36,3,205.6]],[1798397396.385464,[[3,true]],[33,3,53.7]],[1798397399.6135545,[[3,true]],[9,0,53.7]],[1798397402.644319,[[3,true]],[9,0,53.7]],[1798397405.6704473,[[3,true]],[9,0,53.7]],[1798397408.6777663,[[3,true]],[9,0,53.7]],[1798397411.686028,[[3,true]],[9,0,53.7]],[1798397414.6916142,[[3,true]],[9,0,53.7]],[1798397417.8248174,[[3,true]],[9,0,53.7]],[1798397421.30655,[[3,true]],[9,0,53.7]],[1798397424.3919356,[[3,true]],[9,0,53.7]],[1798397427.4062521,[[3,true]],[9,0,53.7]],[1798397430.5236554,[[3,true]],[9,0,53.7]],[1798397433.5588262,[[3,true]],[9,0,53.7]],[1798397436.563447,[[3,true]],[7,0,53.7]],[1798397439.577254,[[3,true]],[5,0,53.7]],[1798397442.9477117,[[3,true]],[5,0,53.7]],[1798397446.0075383,[[3,true]],[5,0,53.7]],[1798397449.0150054,[[3,true]],[5,0,53.7]],[1798397452.0207725,[[3,true]],[0,0,null]],[1798397455.109852,[[3,true]],[0,0,null]],[1798397458.383598,[[3,true]],[0,0,null]],[1798397461.5687099,[[3,true]],[0,0,null]],[1798397464.6274695,[[3,true]],[0,0,null]],[1798397467.6337583,[[3,true]],[0,0,null]],[1798397470.6368191,[[3,true]],[0,0,null]],[1798397473.767177,[[3,true]],[0,0,null]],[1798397479.792798,[[3,true]],[0,0,null]],[1798397482.79862,[[3,true]],[0,0,null]],[1798397485.8034704,[[3,true]],[0,0,null]],[1798397488.3580017,[[3,true]],[1,0,8.0]],[1798397491.8096423,[[3,true]],[3,0,11.1]],[1798397494.8149388,[[3,true]],[3,0,11.1]],[1798397497.8196876,[[3,true]],[3,0,11.1]],[1798397500.8265526,[[3,true]],[3,0,11.1]],[1798397503.8303616,[[3,true]],[3,0,11.1]],[1798397506.833352,[[3,true]],[3,0,11.1]],[1798397510.060691,[[3,true]],[3,0,11.1]],[1798397513.086808,[[3,true]],[3,0,11.1]],[1798397516.1069996,[[3,true]],[3,0,11.1]],[1798397518.6033175,[[3,true]],[3,0,11.1]],[1798397522.1160626,[[3,true]],[4,0,11.1]],[1798397525.5899541,[[3,true]],[4,0,11.1]],[1798397528.6674142,[[3,true]],[4,0,11.1]],[1798397531.671101,[[3,true]],[4,0,11.1]],[1798397534.6739633,[[3,true]],[4,0,11.1]],[1798397537.6793497,[[3,true]],[4,0,11.1]],[1798397540.688108,[[3,true]],[4,0,11.1]],[1798397543.6925101,[[3,true]],[4,0,11.1]],[1798397546.6977992,[[3,true]],[4,0,11.1]],[1798397548.746661,[[3,true]],[1,0,8.0]],[1798397552.7590263,[[3,true]],[2,0,8.0]],[1798397555.7645507,[[3,true]],[2,0,8.0]],[1798397558.769555,[[3,true]],[2,0,8.0]],[1798397561.7733536,[[3,true]],[2,0,8.0]],[1798397564.7800877,[[3,true]],[2,0,8.0]],[1798397570.807853,[[3,true]],[2,0,8.0]],[1798397573.8115015,[[3,true]],[2,0,8.0]],[1798397576.8990862,[[3,true]],[2,0,8.0]],[1798397578.8822129,[[3,true]],[1,0,5.8]],[1798397583.0395844,[[3,true]],[2,0,7.6]],[1798397586.0531855,[[3,true]],[2,0,7.6]],[1798397589.0698547,[[3,true]],[2,0,7.6]],[1798397592.0736122,[[3,true]],[2,0,7.6]],[1798397595.0817847,[[3,true]],[2,0,7.6]],[1798397598.0882509,[[3,true]],[2,0,7.6]],[1798397601.0922298,[[3,true]],[2,0,7.6]],[1798397604.1049283,[[3,true]],[2,0,7.6]],[1798397607.1112597,[[3,true]],[2,0,7.6]],[1798397609.0080278,[[3,true]],[1,0,7.6]]],\"events\":[[1798397337.8178916,0,3,true,\"on\"],[1798397337.7230227,0,2,false,\"change\"],[1798397337.646607,0,1,false,\"change\"],[1798397303.0462894,0,0,false,\"change\"],[1798397302.7775056,0,1,false,\"change\"],[1798397302.5960987,0,0,false,\"change\"],[1798397302.0276885,0,1,false,\"change\"]]}"
+    },
+    {
+      "label": "92-clear-monitor-5",
+      "atUtc": "2026-12-27T18:53:59Z",
+      "method": "GET",
+      "path": "/monitor/data",
+      "form": null,
+      "extraHeaders": null,
+      "httpStatus": 200,
+      "elapsedMs": 40.1,
+      "text": "{\"code\":\"113\",\"title\":\"Моя группа\",\"brand\":\"Семья • Клуб\",\"at\":1798397639.1133635,\"started\":true,\"rules\":[{\"title\":\"Ошибки списания\",\"unit\":\"событий\",\"limit\":3,\"op\":\">=\",\"rule\":\"Поддержка видит сигнал при 3 уникальных requestId с FAMILY_UNAVAILABLE или STORAGE_UNAVAILABLE за 5 минут. Недостаток баллов и ошибки прав исключены.\",\"clear\":\"Когда за последние 5 минут остаётся меньше трёх ошибок, сигнал снимается.\",\"alert\":\"Семейное списание недоступно\",\"steps\":[[0,0,false,\"Не хватает баллов, счётчик не меняется\"],[10,1,false,\"R1 · FAMILY_UNAVAILABLE\"],[20,1,false,\"Дубликат R1 исключён\"],[40,2,false,\"R2 · STORAGE_UNAVAILABLE\"],[60,3,true,\"R3 · FAMILY_UNAVAILABLE\"],[310,2,false,\"R1 вне окна\"]]}],\"hint\":\"У Бориса включите недоступность семейного модуля и запросите сумму больше личного остатка. Отдельно проверьте «Сбой до записи».\",\"source\":\"docs/runbook.md:75\",\"assumption\":\"\",\"errors\":[],\"cadence\":0,\"history\":[[1798397152.5590596,[[0,false]],[0,0,null]],[1798397155.554872,[[0,false]],[1,0,9.8]],[1798397158.5845582,[[0,false]],[1,0,9.8]],[1798397161.5889957,[[0,false]],[1,0,9.8]],[1798397164.592496,[[0,false]],[1,0,9.8]],[1798397170.6024716,[[0,false]],[1,0,9.8]],[1798397172.168306,[[0,false]],[1,0,9.8]],[1798397177.081337,[[0,false]],[2,0,68.5]],[1798397180.121562,[[0,false]],[2,0,68.5]],[1798397183.1492293,[[0,false]],[2,0,68.5]],[1798397186.7738132,[[0,false]],[2,0,68.5]],[1798397189.47061,[[0,false]],[3,0,68.5]],[1798397192.4765623,[[0,false]],[3,0,68.5]],[1798397195.5251167,[[0,false]],[3,0,68.5]],[1798397198.603717,[[0,false]],[3,0,68.5]],[1798397201.628914,[[0,false]],[3,0,68.5]],[1798397204.6318498,[[0,false]],[3,0,68.5]],[1798397210.6473348,[[0,false]],[3,0,68.5]],[1798397213.6528857,[[0,false]],[2,0,68.5]],[1798397216.6580124,[[0,false]],[2,0,68.5]],[1798397219.6659112,[[0,false]],[2,0,68.5]],[1798397222.768541,[[0,false]],[2,0,68.5]],[1798397226.2351172,[[0,false]],[2,0,68.5]],[1798397229.269821,[[0,false]],[2,0,68.5]],[1798397232.27459,[[0,false]],[1,0,10.5]],[1798397235.2996585,[[0,false]],[1,0,10.5]],[1798397237.3056674,[[0,false]],[17,0,197.1]],[1798397241.3067482,[[0,false]],[17,0,197.1]],[1798397244.403505,[[0,false]],[17,0,197.1]],[1798397247.4311762,[[0,false]],[16,0,197.1]],[1798397250.4339497,[[0,false]],[16,0,197.1]],[1798397253.4378417,[[0,false]],[16,0,197.1]],[1798397256.0950198,[[0,false]],[26,0,184.1]],[1798397259.469543,[[0,false]],[27,0,184.1]],[1798397262.4750166,[[0,false]],[27,0,184.1]],[1798397265.490266,[[0,false]],[27,0,184.1]],[1798397268.5023298,[[0,false]],[27,0,184.1]],[1798397271.50635,[[0,false]],[27,0,184.1]],[1798397274.5119529,[[0,false]],[27,0,184.1]],[1798397277.516979,[[0,false]],[27,0,184.1]],[1798397280.5201204,[[0,false]],[27,0,184.1]],[1798397282.0674922,[[0,false]],[27,0,184.1]],[1798397285.426676,[[0,false]],[28,0,184.1]],[1798397289.7898679,[[0,false]],[28,0,184.1]],[1798397292.7946694,[[0,false]],[28,0,184.1]],[1798397295.7972937,[[0,false]],[28,0,184.1]],[1798397300.5249445,[[0,false]],[24,0,184.1]],[1798397301.9595702,[[0,false]],[29,0,184.1]],[1798397302.50568,[[1,false]],[37,1,184.1]],[1798397302.688282,[[0,false]],[41,1,183.8]],[1798397302.97509,[[1,false]],[49,2,183.8]],[1798397304.0270102,[[0,false]],[63,3,183.8]],[1798397305.3148098,[[0,false]],[71,3,183.8]],[1798397307.8344834,[[0,false]],[73,3,183.8]],[1798397310.8385978,[[0,false]],[73,3,183.8]],[1798397313.9902196,[[0,false]],[73,3,183.8]],[1798397317.0652735,[[0,false]],[62,3,40.7]],[1798397320.0726318,[[0,false]],[62,3,40.7]],[1798397323.076826,[[0,false]],[62,3,40.7]],[1798397326.1689887,[[0,false]],[62,3,40.7]],[1798397329.179448,[[0,false]],[62,3,40.7]],[1798397332.1831863,[[0,false]],[62,3,40.7]],[1798397335.262468,[[0,false]],[63,3,183.8]],[1798397337.6073382,[[0,false]],[82,3,183.8]],[1798397337.646607,[[1,false]],[83,3,183.8]],[1798397337.7230227,[[2,false]],[84,4,183.8]],[1798397337.9050047,[[3,true]],[86,6,183.8]],[1798397341.252435,[[3,true]],[89,6,183.8]],[1798397344.3001854,[[3,true]],[88,6,183.8]],[1798397347.351317,[[3,true]],[88,6,183.8]],[1798397350.3581362,[[3,true]],[88,6,183.8]],[1798397353.3624504,[[3,true]],[88,6,183.8]],[1798397356.3743055,[[3,true]],[88,6,183.8]],[1798397359.3954813,[[3,true]],[88,6,183.8]],[1798397362.442204,[[3,true]],[64,5,41.9]],[1798397365.44954,[[3,true]],[27,3,205.6]],[1798397368.7495587,[[3,true]],[27,3,205.6]],[1798397371.8221622,[[3,true]],[27,3,205.6]],[1798397374.875864,[[3,true]],[27,3,205.6]],[1798397376.5470233,[[3,true]],[28,3,205.6]],[1798397379.475071,[[3,true]],[30,3,205.6]],[1798397384.276921,[[3,true]],[31,3,205.6]],[1798397387.3520563,[[3,true]],[31,3,205.6]],[1798397391.2711709,[[3,true]],[35,3,205.6]],[1798397393.3653526,[[3,true]],[36,3,205.6]],[1798397396.385464,[[3,true]],[33,3,53.7]],[1798397399.6135545,[[3,true]],[9,0,53.7]],[1798397402.644319,[[3,true]],[9,0,53.7]],[1798397405.6704473,[[3,true]],[9,0,53.7]],[1798397408.6777663,[[3,true]],[9,0,53.7]],[1798397411.686028,[[3,true]],[9,0,53.7]],[1798397414.6916142,[[3,true]],[9,0,53.7]],[1798397417.8248174,[[3,true]],[9,0,53.7]],[1798397421.30655,[[3,true]],[9,0,53.7]],[1798397424.3919356,[[3,true]],[9,0,53.7]],[1798397427.4062521,[[3,true]],[9,0,53.7]],[1798397430.5236554,[[3,true]],[9,0,53.7]],[1798397433.5588262,[[3,true]],[9,0,53.7]],[1798397436.563447,[[3,true]],[7,0,53.7]],[1798397439.577254,[[3,true]],[5,0,53.7]],[1798397442.9477117,[[3,true]],[5,0,53.7]],[1798397446.0075383,[[3,true]],[5,0,53.7]],[1798397449.0150054,[[3,true]],[5,0,53.7]],[1798397452.0207725,[[3,true]],[0,0,null]],[1798397455.109852,[[3,true]],[0,0,null]],[1798397458.383598,[[3,true]],[0,0,null]],[1798397461.5687099,[[3,true]],[0,0,null]],[1798397464.6274695,[[3,true]],[0,0,null]],[1798397467.6337583,[[3,true]],[0,0,null]],[1798397470.6368191,[[3,true]],[0,0,null]],[1798397473.767177,[[3,true]],[0,0,null]],[1798397479.792798,[[3,true]],[0,0,null]],[1798397482.79862,[[3,true]],[0,0,null]],[1798397485.8034704,[[3,true]],[0,0,null]],[1798397488.3580017,[[3,true]],[1,0,8.0]],[1798397491.8096423,[[3,true]],[3,0,11.1]],[1798397494.8149388,[[3,true]],[3,0,11.1]],[1798397497.8196876,[[3,true]],[3,0,11.1]],[1798397500.8265526,[[3,true]],[3,0,11.1]],[1798397503.8303616,[[3,true]],[3,0,11.1]],[1798397506.833352,[[3,true]],[3,0,11.1]],[1798397510.060691,[[3,true]],[3,0,11.1]],[1798397513.086808,[[3,true]],[3,0,11.1]],[1798397516.1069996,[[3,true]],[3,0,11.1]],[1798397518.6033175,[[3,true]],[3,0,11.1]],[1798397522.1160626,[[3,true]],[4,0,11.1]],[1798397525.5899541,[[3,true]],[4,0,11.1]],[1798397528.6674142,[[3,true]],[4,0,11.1]],[1798397531.671101,[[3,true]],[4,0,11.1]],[1798397534.6739633,[[3,true]],[4,0,11.1]],[1798397537.6793497,[[3,true]],[4,0,11.1]],[1798397540.688108,[[3,true]],[4,0,11.1]],[1798397543.6925101,[[3,true]],[4,0,11.1]],[1798397546.6977992,[[3,true]],[4,0,11.1]],[1798397548.746661,[[3,true]],[1,0,8.0]],[1798397552.7590263,[[3,true]],[2,0,8.0]],[1798397555.7645507,[[3,true]],[2,0,8.0]],[1798397558.769555,[[3,true]],[2,0,8.0]],[1798397561.7733536,[[3,true]],[2,0,8.0]],[1798397564.7800877,[[3,true]],[2,0,8.0]],[1798397570.807853,[[3,true]],[2,0,8.0]],[1798397573.8115015,[[3,true]],[2,0,8.0]],[1798397576.8990862,[[3,true]],[2,0,8.0]],[1798397578.8822129,[[3,true]],[1,0,5.8]],[1798397583.0395844,[[3,true]],[2,0,7.6]],[1798397586.0531855,[[3,true]],[2,0,7.6]],[1798397589.0698547,[[3,true]],[2,0,7.6]],[1798397592.0736122,[[3,true]],[2,0,7.6]],[1798397595.0817847,[[3,true]],[2,0,7.6]],[1798397598.0882509,[[3,true]],[2,0,7.6]],[1798397601.0922298,[[3,true]],[2,0,7.6]],[1798397604.1049283,[[3,true]],[2,0,7.6]],[1798397607.1112597,[[3,true]],[2,0,7.6]],[1798397609.0080278,[[3,true]],[1,0,7.6]],[1798397613.119621,[[3,true]],[2,0,7.6]],[1798397616.1254623,[[3,true]],[2,0,7.6]],[1798397619.1295896,[[3,true]],[2,0,7.6]],[1798397622.2395966,[[3,true]],[2,0,7.6]],[1798397628.2789953,[[3,true]],[2,0,7.6]],[1798397631.284632,[[3,true]],[2,0,7.6]],[1798397634.295089,[[3,true]],[2,0,7.6]],[1798397637.2980688,[[3,true]],[2,0,7.6]],[1798397639.1129124,[[0,false]],[1,0,4.0]]],\"events\":[[1798397639.1129124,0,0,false,\"off\"],[1798397337.8178916,0,3,true,\"on\"],[1798397337.7230227,0,2,false,\"change\"],[1798397337.646607,0,1,false,\"change\"],[1798397303.0462894,0,0,false,\"change\"],[1798397302.7775056,0,1,false,\"change\"],[1798397302.5960987,0,0,false,\"change\"],[1798397302.0276885,0,1,false,\"change\"]]}"
+    },
+    {
+      "label": "92-clear-monitor-6",
+      "atUtc": "2026-12-27T18:54:09Z",
+      "method": "GET",
+      "path": "/monitor/data",
+      "form": null,
+      "extraHeaders": null,
+      "httpStatus": 200,
+      "elapsedMs": 78.7,
+      "text": "{\"code\":\"113\",\"title\":\"Моя группа\",\"brand\":\"Семья • Клуб\",\"at\":1798397650.0553102,\"started\":true,\"rules\":[{\"title\":\"Ошибки списания\",\"unit\":\"событий\",\"limit\":3,\"op\":\">=\",\"rule\":\"Поддержка видит сигнал при 3 уникальных requestId с FAMILY_UNAVAILABLE или STORAGE_UNAVAILABLE за 5 минут. Недостаток баллов и ошибки прав исключены.\",\"clear\":\"Когда за последние 5 минут остаётся меньше трёх ошибок, сигнал снимается.\",\"alert\":\"Семейное списание недоступно\",\"steps\":[[0,0,false,\"Не хватает баллов, счётчик не меняется\"],[10,1,false,\"R1 · FAMILY_UNAVAILABLE\"],[20,1,false,\"Дубликат R1 исключён\"],[40,2,false,\"R2 · STORAGE_UNAVAILABLE\"],[60,3,true,\"R3 · FAMILY_UNAVAILABLE\"],[310,2,false,\"R1 вне окна\"]]}],\"hint\":\"У Бориса включите недоступность семейного модуля и запросите сумму больше личного остатка. Отдельно проверьте «Сбой до записи».\",\"source\":\"docs/runbook.md:75\",\"assumption\":\"\",\"errors\":[],\"cadence\":0,\"history\":[[1798397152.5590596,[[0,false]],[0,0,null]],[1798397155.554872,[[0,false]],[1,0,9.8]],[1798397158.5845582,[[0,false]],[1,0,9.8]],[1798397161.5889957,[[0,false]],[1,0,9.8]],[1798397164.592496,[[0,false]],[1,0,9.8]],[1798397170.6024716,[[0,false]],[1,0,9.8]],[1798397172.168306,[[0,false]],[1,0,9.8]],[1798397177.081337,[[0,false]],[2,0,68.5]],[1798397180.121562,[[0,false]],[2,0,68.5]],[1798397183.1492293,[[0,false]],[2,0,68.5]],[1798397186.7738132,[[0,false]],[2,0,68.5]],[1798397189.47061,[[0,false]],[3,0,68.5]],[1798397192.4765623,[[0,false]],[3,0,68.5]],[1798397195.5251167,[[0,false]],[3,0,68.5]],[1798397198.603717,[[0,false]],[3,0,68.5]],[1798397201.628914,[[0,false]],[3,0,68.5]],[1798397204.6318498,[[0,false]],[3,0,68.5]],[1798397210.6473348,[[0,false]],[3,0,68.5]],[1798397213.6528857,[[0,false]],[2,0,68.5]],[1798397216.6580124,[[0,false]],[2,0,68.5]],[1798397219.6659112,[[0,false]],[2,0,68.5]],[1798397222.768541,[[0,false]],[2,0,68.5]],[1798397226.2351172,[[0,false]],[2,0,68.5]],[1798397229.269821,[[0,false]],[2,0,68.5]],[1798397232.27459,[[0,false]],[1,0,10.5]],[1798397235.2996585,[[0,false]],[1,0,10.5]],[1798397237.3056674,[[0,false]],[17,0,197.1]],[1798397241.3067482,[[0,false]],[17,0,197.1]],[1798397244.403505,[[0,false]],[17,0,197.1]],[1798397247.4311762,[[0,false]],[16,0,197.1]],[1798397250.4339497,[[0,false]],[16,0,197.1]],[1798397253.4378417,[[0,false]],[16,0,197.1]],[1798397256.0950198,[[0,false]],[26,0,184.1]],[1798397259.469543,[[0,false]],[27,0,184.1]],[1798397262.4750166,[[0,false]],[27,0,184.1]],[1798397265.490266,[[0,false]],[27,0,184.1]],[1798397268.5023298,[[0,false]],[27,0,184.1]],[1798397271.50635,[[0,false]],[27,0,184.1]],[1798397274.5119529,[[0,false]],[27,0,184.1]],[1798397277.516979,[[0,false]],[27,0,184.1]],[1798397280.5201204,[[0,false]],[27,0,184.1]],[1798397282.0674922,[[0,false]],[27,0,184.1]],[1798397285.426676,[[0,false]],[28,0,184.1]],[1798397289.7898679,[[0,false]],[28,0,184.1]],[1798397292.7946694,[[0,false]],[28,0,184.1]],[1798397295.7972937,[[0,false]],[28,0,184.1]],[1798397300.5249445,[[0,false]],[24,0,184.1]],[1798397301.9595702,[[0,false]],[29,0,184.1]],[1798397302.50568,[[1,false]],[37,1,184.1]],[1798397302.688282,[[0,false]],[41,1,183.8]],[1798397302.97509,[[1,false]],[49,2,183.8]],[1798397304.0270102,[[0,false]],[63,3,183.8]],[1798397305.3148098,[[0,false]],[71,3,183.8]],[1798397307.8344834,[[0,false]],[73,3,183.8]],[1798397310.8385978,[[0,false]],[73,3,183.8]],[1798397313.9902196,[[0,false]],[73,3,183.8]],[1798397317.0652735,[[0,false]],[62,3,40.7]],[1798397320.0726318,[[0,false]],[62,3,40.7]],[1798397323.076826,[[0,false]],[62,3,40.7]],[1798397326.1689887,[[0,false]],[62,3,40.7]],[1798397329.179448,[[0,false]],[62,3,40.7]],[1798397332.1831863,[[0,false]],[62,3,40.7]],[1798397335.262468,[[0,false]],[63,3,183.8]],[1798397337.6073382,[[0,false]],[82,3,183.8]],[1798397337.646607,[[1,false]],[83,3,183.8]],[1798397337.7230227,[[2,false]],[84,4,183.8]],[1798397337.9050047,[[3,true]],[86,6,183.8]],[1798397341.252435,[[3,true]],[89,6,183.8]],[1798397344.3001854,[[3,true]],[88,6,183.8]],[1798397347.351317,[[3,true]],[88,6,183.8]],[1798397350.3581362,[[3,true]],[88,6,183.8]],[1798397353.3624504,[[3,true]],[88,6,183.8]],[1798397356.3743055,[[3,true]],[88,6,183.8]],[1798397359.3954813,[[3,true]],[88,6,183.8]],[1798397362.442204,[[3,true]],[64,5,41.9]],[1798397365.44954,[[3,true]],[27,3,205.6]],[1798397368.7495587,[[3,true]],[27,3,205.6]],[1798397371.8221622,[[3,true]],[27,3,205.6]],[1798397374.875864,[[3,true]],[27,3,205.6]],[1798397376.5470233,[[3,true]],[28,3,205.6]],[1798397379.475071,[[3,true]],[30,3,205.6]],[1798397384.276921,[[3,true]],[31,3,205.6]],[1798397387.3520563,[[3,true]],[31,3,205.6]],[1798397391.2711709,[[3,true]],[35,3,205.6]],[1798397393.3653526,[[3,true]],[36,3,205.6]],[1798397396.385464,[[3,true]],[33,3,53.7]],[1798397399.6135545,[[3,true]],[9,0,53.7]],[1798397402.644319,[[3,true]],[9,0,53.7]],[1798397405.6704473,[[3,true]],[9,0,53.7]],[1798397408.6777663,[[3,true]],[9,0,53.7]],[1798397411.686028,[[3,true]],[9,0,53.7]],[1798397414.6916142,[[3,true]],[9,0,53.7]],[1798397417.8248174,[[3,true]],[9,0,53.7]],[1798397421.30655,[[3,true]],[9,0,53.7]],[1798397424.3919356,[[3,true]],[9,0,53.7]],[1798397427.4062521,[[3,true]],[9,0,53.7]],[1798397430.5236554,[[3,true]],[9,0,53.7]],[1798397433.5588262,[[3,true]],[9,0,53.7]],[1798397436.563447,[[3,true]],[7,0,53.7]],[1798397439.577254,[[3,true]],[5,0,53.7]],[1798397442.9477117,[[3,true]],[5,0,53.7]],[1798397446.0075383,[[3,true]],[5,0,53.7]],[1798397449.0150054,[[3,true]],[5,0,53.7]],[1798397452.0207725,[[3,true]],[0,0,null]],[1798397455.109852,[[3,true]],[0,0,null]],[1798397458.383598,[[3,true]],[0,0,null]],[1798397461.5687099,[[3,true]],[0,0,null]],[1798397464.6274695,[[3,true]],[0,0,null]],[1798397467.6337583,[[3,true]],[0,0,null]],[1798397470.6368191,[[3,true]],[0,0,null]],[1798397473.767177,[[3,true]],[0,0,null]],[1798397479.792798,[[3,true]],[0,0,null]],[1798397482.79862,[[3,true]],[0,0,null]],[1798397485.8034704,[[3,true]],[0,0,null]],[1798397488.3580017,[[3,true]],[1,0,8.0]],[1798397491.8096423,[[3,true]],[3,0,11.1]],[1798397494.8149388,[[3,true]],[3,0,11.1]],[1798397497.8196876,[[3,true]],[3,0,11.1]],[1798397500.8265526,[[3,true]],[3,0,11.1]],[1798397503.8303616,[[3,true]],[3,0,11.1]],[1798397506.833352,[[3,true]],[3,0,11.1]],[1798397510.060691,[[3,true]],[3,0,11.1]],[1798397513.086808,[[3,true]],[3,0,11.1]],[1798397516.1069996,[[3,true]],[3,0,11.1]],[1798397518.6033175,[[3,true]],[3,0,11.1]],[1798397522.1160626,[[3,true]],[4,0,11.1]],[1798397525.5899541,[[3,true]],[4,0,11.1]],[1798397528.6674142,[[3,true]],[4,0,11.1]],[1798397531.671101,[[3,true]],[4,0,11.1]],[1798397534.6739633,[[3,true]],[4,0,11.1]],[1798397537.6793497,[[3,true]],[4,0,11.1]],[1798397540.688108,[[3,true]],[4,0,11.1]],[1798397543.6925101,[[3,true]],[4,0,11.1]],[1798397546.6977992,[[3,true]],[4,0,11.1]],[1798397548.746661,[[3,true]],[1,0,8.0]],[1798397552.7590263,[[3,true]],[2,0,8.0]],[1798397555.7645507,[[3,true]],[2,0,8.0]],[1798397558.769555,[[3,true]],[2,0,8.0]],[1798397561.7733536,[[3,true]],[2,0,8.0]],[1798397564.7800877,[[3,true]],[2,0,8.0]],[1798397570.807853,[[3,true]],[2,0,8.0]],[1798397573.8115015,[[3,true]],[2,0,8.0]],[1798397576.8990862,[[3,true]],[2,0,8.0]],[1798397578.8822129,[[3,true]],[1,0,5.8]],[1798397583.0395844,[[3,true]],[2,0,7.6]],[1798397586.0531855,[[3,true]],[2,0,7.6]],[1798397589.0698547,[[3,true]],[2,0,7.6]],[1798397592.0736122,[[3,true]],[2,0,7.6]],[1798397595.0817847,[[3,true]],[2,0,7.6]],[1798397598.0882509,[[3,true]],[2,0,7.6]],[1798397601.0922298,[[3,true]],[2,0,7.6]],[1798397604.1049283,[[3,true]],[2,0,7.6]],[1798397607.1112597,[[3,true]],[2,0,7.6]],[1798397609.0080278,[[3,true]],[1,0,7.6]],[1798397613.119621,[[3,true]],[2,0,7.6]],[1798397616.1254623,[[3,true]],[2,0,7.6]],[1798397619.1295896,[[3,true]],[2,0,7.6]],[1798397622.2395966,[[3,true]],[2,0,7.6]],[1798397628.2789953,[[3,true]],[2,0,7.6]],[1798397631.284632,[[3,true]],[2,0,7.6]],[1798397634.295089,[[3,true]],[2,0,7.6]],[1798397637.2980688,[[3,true]],[2,0,7.6]],[1798397639.1129124,[[0,false]],[1,0,4.0]],[1798397643.3420334,[[0,false]],[2,0,6.0]],[1798397646.352819,[[0,false]],[2,0,6.0]],[1798397649.4036822,[[0,false]],[2,0,6.0]]],\"events\":[[1798397639.1129124,0,0,false,\"off\"],[1798397337.8178916,0,3,true,\"on\"],[1798397337.7230227,0,2,false,\"change\"],[1798397337.646607,0,1,false,\"change\"],[1798397303.0462894,0,0,false,\"change\"],[1798397302.7775056,0,1,false,\"change\"],[1798397302.5960987,0,0,false,\"change\"],[1798397302.0276885,0,1,false,\"change\"]]}"
+    },
+    {
+      "label": "93-clear-events-0",
+      "atUtc": "2026-12-27T18:51:28Z",
+      "method": "GET",
+      "path": "/api/support/events",
+      "form": null,
+      "extraHeaders": null,
+      "httpStatus": 200,
+      "elapsedMs": 45.8,
+      "text": "{\"events\":[{\"at\":1798397337.6459455,\"code\":\"FAMILY_UNAVAILABLE\",\"requestId\":\"76a4aed9-024f-40c5-8e02-16aa222ae0ba\"},{\"at\":1798397337.722511,\"code\":\"FAMILY_UNAVAILABLE\",\"requestId\":\"34c03b20-910a-4610-a81d-09c1da30abd9\"},{\"at\":1798397337.8141,\"code\":\"FAMILY_UNAVAILABLE\",\"requestId\":\"2e9b5daf-4686-4f9e-b5b3-77cb6621696e\"},{\"at\":1798397391.1917553,\"code\":\"SESSION\",\"requestId\":\"928129af-ea29-4509-af08-1eeee28ae505\"},{\"at\":1798397391.2701702,\"code\":\"SESSION\",\"requestId\":\"fe6cb179-8c55-492a-8c0c-1afc22e5cf89\"}],\"alert\":true}"
+    },
+    {
+      "label": "93-clear-events-1",
+      "atUtc": "2026-12-27T18:51:58Z",
+      "method": "GET",
+      "path": "/api/support/events",
+      "form": null,
+      "extraHeaders": null,
+      "httpStatus": 200,
+      "elapsedMs": 35.9,
+      "text": "{\"events\":[{\"at\":1798397337.6459455,\"code\":\"FAMILY_UNAVAILABLE\",\"requestId\":\"76a4aed9-024f-40c5-8e02-16aa222ae0ba\"},{\"at\":1798397337.722511,\"code\":\"FAMILY_UNAVAILABLE\",\"requestId\":\"34c03b20-910a-4610-a81d-09c1da30abd9\"},{\"at\":1798397337.8141,\"code\":\"FAMILY_UNAVAILABLE\",\"requestId\":\"2e9b5daf-4686-4f9e-b5b3-77cb6621696e\"},{\"at\":1798397391.1917553,\"code\":\"SESSION\",\"requestId\":\"928129af-ea29-4509-af08-1eeee28ae505\"},{\"at\":1798397391.2701702,\"code\":\"SESSION\",\"requestId\":\"fe6cb179-8c55-492a-8c0c-1afc22e5cf89\"}],\"alert\":true}"
+    },
+    {
+      "label": "93-clear-events-2",
+      "atUtc": "2026-12-27T18:52:28Z",
+      "method": "GET",
+      "path": "/api/support/events",
+      "form": null,
+      "extraHeaders": null,
+      "httpStatus": 200,
+      "elapsedMs": 73.1,
+      "text": "{\"events\":[{\"at\":1798397337.6459455,\"code\":\"FAMILY_UNAVAILABLE\",\"requestId\":\"76a4aed9-024f-40c5-8e02-16aa222ae0ba\"},{\"at\":1798397337.722511,\"code\":\"FAMILY_UNAVAILABLE\",\"requestId\":\"34c03b20-910a-4610-a81d-09c1da30abd9\"},{\"at\":1798397337.8141,\"code\":\"FAMILY_UNAVAILABLE\",\"requestId\":\"2e9b5daf-4686-4f9e-b5b3-77cb6621696e\"},{\"at\":1798397391.1917553,\"code\":\"SESSION\",\"requestId\":\"928129af-ea29-4509-af08-1eeee28ae505\"},{\"at\":1798397391.2701702,\"code\":\"SESSION\",\"requestId\":\"fe6cb179-8c55-492a-8c0c-1afc22e5cf89\"}],\"alert\":true}"
+    },
+    {
+      "label": "93-clear-events-3",
+      "atUtc": "2026-12-27T18:52:58Z",
+      "method": "GET",
+      "path": "/api/support/events",
+      "form": null,
+      "extraHeaders": null,
+      "httpStatus": 200,
+      "elapsedMs": 39.0,
+      "text": "{\"events\":[{\"at\":1798397337.6459455,\"code\":\"FAMILY_UNAVAILABLE\",\"requestId\":\"76a4aed9-024f-40c5-8e02-16aa222ae0ba\"},{\"at\":1798397337.722511,\"code\":\"FAMILY_UNAVAILABLE\",\"requestId\":\"34c03b20-910a-4610-a81d-09c1da30abd9\"},{\"at\":1798397337.8141,\"code\":\"FAMILY_UNAVAILABLE\",\"requestId\":\"2e9b5daf-4686-4f9e-b5b3-77cb6621696e\"},{\"at\":1798397391.1917553,\"code\":\"SESSION\",\"requestId\":\"928129af-ea29-4509-af08-1eeee28ae505\"},{\"at\":1798397391.2701702,\"code\":\"SESSION\",\"requestId\":\"fe6cb179-8c55-492a-8c0c-1afc22e5cf89\"}],\"alert\":true}"
+    },
+    {
+      "label": "93-clear-events-4",
+      "atUtc": "2026-12-27T18:53:28Z",
+      "method": "GET",
+      "path": "/api/support/events",
+      "form": null,
+      "extraHeaders": null,
+      "httpStatus": 200,
+      "elapsedMs": 65.0,
+      "text": "{\"events\":[{\"at\":1798397337.6459455,\"code\":\"FAMILY_UNAVAILABLE\",\"requestId\":\"76a4aed9-024f-40c5-8e02-16aa222ae0ba\"},{\"at\":1798397337.722511,\"code\":\"FAMILY_UNAVAILABLE\",\"requestId\":\"34c03b20-910a-4610-a81d-09c1da30abd9\"},{\"at\":1798397337.8141,\"code\":\"FAMILY_UNAVAILABLE\",\"requestId\":\"2e9b5daf-4686-4f9e-b5b3-77cb6621696e\"},{\"at\":1798397391.1917553,\"code\":\"SESSION\",\"requestId\":\"928129af-ea29-4509-af08-1eeee28ae505\"},{\"at\":1798397391.2701702,\"code\":\"SESSION\",\"requestId\":\"fe6cb179-8c55-492a-8c0c-1afc22e5cf89\"}],\"alert\":true}"
+    },
+    {
+      "label": "93-clear-events-5",
+      "atUtc": "2026-12-27T18:53:59Z",
+      "method": "GET",
+      "path": "/api/support/events",
+      "form": null,
+      "extraHeaders": null,
+      "httpStatus": 200,
+      "elapsedMs": 35.7,
+      "text": "{\"events\":[{\"at\":1798397337.6459455,\"code\":\"FAMILY_UNAVAILABLE\",\"requestId\":\"76a4aed9-024f-40c5-8e02-16aa222ae0ba\"},{\"at\":1798397337.722511,\"code\":\"FAMILY_UNAVAILABLE\",\"requestId\":\"34c03b20-910a-4610-a81d-09c1da30abd9\"},{\"at\":1798397337.8141,\"code\":\"FAMILY_UNAVAILABLE\",\"requestId\":\"2e9b5daf-4686-4f9e-b5b3-77cb6621696e\"},{\"at\":1798397391.1917553,\"code\":\"SESSION\",\"requestId\":\"928129af-ea29-4509-af08-1eeee28ae505\"},{\"at\":1798397391.2701702,\"code\":\"SESSION\",\"requestId\":\"fe6cb179-8c55-492a-8c0c-1afc22e5cf89\"}],\"alert\":false}"
+    },
+    {
+      "label": "93-clear-events-6",
+      "atUtc": "2026-12-27T18:54:10Z",
+      "method": "GET",
+      "path": "/api/support/events",
+      "form": null,
+      "extraHeaders": null,
+      "httpStatus": 200,
+      "elapsedMs": 65.5,
+      "text": "{\"events\":[{\"at\":1798397337.6459455,\"code\":\"FAMILY_UNAVAILABLE\",\"requestId\":\"76a4aed9-024f-40c5-8e02-16aa222ae0ba\"},{\"at\":1798397337.722511,\"code\":\"FAMILY_UNAVAILABLE\",\"requestId\":\"34c03b20-910a-4610-a81d-09c1da30abd9\"},{\"at\":1798397337.8141,\"code\":\"FAMILY_UNAVAILABLE\",\"requestId\":\"2e9b5daf-4686-4f9e-b5b3-77cb6621696e\"},{\"at\":1798397391.1917553,\"code\":\"SESSION\",\"requestId\":\"928129af-ea29-4509-af08-1eeee28ae505\"},{\"at\":1798397391.2701702,\"code\":\"SESSION\",\"requestId\":\"fe6cb179-8c55-492a-8c0c-1afc22e5cf89\"}],\"alert\":false}"
+    },
+    {
+      "label": "94-browser-e2e-result",
+      "atUtc": "2026-12-27T18:55:21Z",
+      "method": "BROWSER",
+      "path": "/",
+      "text": "Моя группа\nБорис\nВыйти\nПокупка R-042\n2 000 ₽ · Лимит 500\n\nДоступно 140\n\nПрименено 200 бонусов\nOP-R-042\nМоя группа\nОстатки\nЛичный остаток 0\n\nСемейный 140\n\nACTIVE · Анна, Борис, Елена\nРежим\nРаботает\nСемейный модуль недоступен\nСбой до записи\nПотеря ответа\nУстановить"
+    },
+    {
+      "label": "95-api-conflict",
+      "atUtc": "2026-12-27T18:55:21Z",
+      "method": "POST",
+      "path": "/api/me/purchases/R-042/debit",
+      "form": {
+        "points": "201"
+      },
+      "httpStatus": 409,
+      "text": "{\"code\":\"OPERATION_CONFLICT\",\"message\":\"Покупка уже проведена с другой суммой\",\"requestId\":\"baed1d6a-094f-4b69-aa6e-c03a4e6bef58\"}"
+    },
+    {
+      "label": "96-browser-stale-dissolution",
+      "atUtc": "2026-12-27T18:55:24Z",
+      "method": "BROWSER",
+      "path": "/",
+      "text": "Моя группа\nСемейные бонусы недоступны: группа распускается. Доступно личных: 40\nБорис\nВыйти\nПокупка R-042\n2 000 ₽ · Лимит 500\n\nДоступно 40\n\nКоличество бонусов\nПрименить бонусы\nМоя группа\nОстатки\nЛичный остаток 40\n\nСемейный 300\n\nDISSOLVING · Анна, Борис, Елена\nРежим\nРаботает\nСемейный модуль недоступен\nСбой до записи\nПотеря ответа\nУстановить"
+    }
+  ],
+  "auxiliary": {
+    "cookie-attributes": [
+      {
+        "name": "om4_entrance",
+        "secure": true,
+        "path": "/",
+        "attributes": {
+          "HttpOnly": null,
+          "SameSite": "lax"
+        }
+      },
+      {
+        "name": "om4_113",
+        "secure": true,
+        "path": "/",
+        "attributes": {
+          "HttpOnly": null,
+          "SameSite": "lax"
+        }
+      }
+    ],
+    "monitor-training-steps": [
+      "ОМ4\nРабота № 113\n← К приложению\nСЕМЬЯ • КЛУБ / МОЯ ГРУППА\nМониторинг\nПесочница\nУчебный инцидент\nТРЕНИРОВКА · УСКОРЕННОЕ ВРЕМЯ\n+0 с · Не хватает баллов, счётчик не меняется\nПоказаны модельные события. Данные песочницы не меняются.\n←\n1 / 6\n→\nЗапустить\nОшибки списания\nВ норме\n0\nсобытий\nПорог ≥ 3\n0\n3\nШаги тренировки\n+0 с\nУСЛОВИЕ СРАБАТЫВАНИЯ\nСемейное списание недоступно\n\nПоддержка видит сигнал при 3 уникальных requestId с FAMILY_UNAVAILABLE или STORAGE_UNAVAILABLE за 5 минут. Недостаток баллов и ошибки прав исключены.\n\nКАК СНЯТЬ СИГНАЛ\n\nКогда за последние 5 минут остаётся меньше трёх ошибок, сигнал снимается.\n\nОснование · docs/runbook.md:75\nКак вызвать сбой в приложении\n\nУ Бориса включите недоступность семейного модуля и запросите сумму больше личного остатка. Отдельно проверьте «Сбой до записи».\n\nВернуться к данным песочницы\nХод инцидента\nЗаписей · 1\n+0 с\nЗамер\nНе хватает баллов, счётчик не меняется · 0\nТренировка · автопауза при срабатывании\nОМ4 · Только учебные данные",
+      "ОМ4\nРабота № 113\n← К приложению\nСЕМЬЯ • КЛУБ / МОЯ ГРУППА\nМониторинг\nПесочница\nУчебный инцидент\nТРЕНИРОВКА · УСКОРЕННОЕ ВРЕМЯ\n+10 с · R1 · FAMILY_UNAVAILABLE\nПоказаны модельные события. Данные песочницы не меняются.\n←\n2 / 6\n→\nПродолжить\nОшибки списания\nВ норме\n1\nсобытий\nПорог ≥ 3\n0\n3\nШаги тренировки\n+10 с\nУСЛОВИЕ СРАБАТЫВАНИЯ\nСемейное списание недоступно\n\nПоддержка видит сигнал при 3 уникальных requestId с FAMILY_UNAVAILABLE или STORAGE_UNAVAILABLE за 5 минут. Недостаток баллов и ошибки прав исключены.\n\nКАК СНЯТЬ СИГНАЛ\n\nКогда за последние 5 минут остаётся меньше трёх ошибок, сигнал снимается.\n\nОснование · docs/runbook.md:75\nКак вызвать сбой в приложении\n\nУ Бориса включите недоступность семейного модуля и запросите сумму больше личного остатка. Отдельно проверьте «Сбой до записи».\n\nВернуться к данным песочницы\nХод инцидента\nЗаписей · 2\n+10 с\nЗамер\nR1 · FAMILY_UNAVAILABLE · 1\n+0 с\nЗамер\nНе хватает баллов, счётчик не меняется · 0\nТренировка · автопауза при срабатывании\nОМ4 · Только учебные данные",
+      "ОМ4\nРабота № 113\n← К приложению\nСЕМЬЯ • КЛУБ / МОЯ ГРУППА\nМониторинг\nПесочница\nУчебный инцидент\nТРЕНИРОВКА · УСКОРЕННОЕ ВРЕМЯ\n+20 с · Дубликат R1 исключён\nПоказаны модельные события. Данные песочницы не меняются.\n←\n3 / 6\n→\nПродолжить\nОшибки списания\nВ норме\n1\nсобытий\nПорог ≥ 3\n0\n3\nШаги тренировки\n+20 с\nУСЛОВИЕ СРАБАТЫВАНИЯ\nСемейное списание недоступно\n\nПоддержка видит сигнал при 3 уникальных requestId с FAMILY_UNAVAILABLE или STORAGE_UNAVAILABLE за 5 минут. Недостаток баллов и ошибки прав исключены.\n\nКАК СНЯТЬ СИГНАЛ\n\nКогда за последние 5 минут остаётся меньше трёх ошибок, сигнал снимается.\n\nОснование · docs/runbook.md:75\nКак вызвать сбой в приложении\n\nУ Бориса включите недоступность семейного модуля и запросите сумму больше личного остатка. Отдельно проверьте «Сбой до записи».\n\nВернуться к данным песочницы\nХод инцидента\nЗаписей · 3\n+20 с\nЗамер\nДубликат R1 исключён · 1\n+10 с\nЗамер\nR1 · FAMILY_UNAVAILABLE · 1\n+0 с\nЗамер\nНе хватает баллов, счётчик не меняется · 0\nТренировка · автопауза при срабатывании\nОМ4 · Только учебные данные",
+      "ОМ4\nРабота № 113\n← К приложению\nСЕМЬЯ • КЛУБ / МОЯ ГРУППА\nМониторинг\nПесочница\nУчебный инцидент\nТРЕНИРОВКА · УСКОРЕННОЕ ВРЕМЯ\n+40 с · R2 · STORAGE_UNAVAILABLE\nПоказаны модельные события. Данные песочницы не меняются.\n←\n4 / 6\n→\nПродолжить\nОшибки списания\nВ норме\n2\nсобытий\nПорог ≥ 3\n0\n3\nШаги тренировки\n+40 с\nУСЛОВИЕ СРАБАТЫВАНИЯ\nСемейное списание недоступно\n\nПоддержка видит сигнал при 3 уникальных requestId с FAMILY_UNAVAILABLE или STORAGE_UNAVAILABLE за 5 минут. Недостаток баллов и ошибки прав исключены.\n\nКАК СНЯТЬ СИГНАЛ\n\nКогда за последние 5 минут остаётся меньше трёх ошибок, сигнал снимается.\n\nОснование · docs/runbook.md:75\nКак вызвать сбой в приложении\n\nУ Бориса включите недоступность семейного модуля и запросите сумму больше личного остатка. Отдельно проверьте «Сбой до записи».\n\nВернуться к данным песочницы\nХод инцидента\nЗаписей · 4\n+40 с\nЗамер\nR2 · STORAGE_UNAVAILABLE · 2\n+20 с\nЗамер\nДубликат R1 исключён · 1\n+10 с\nЗамер\nR1 · FAMILY_UNAVAILABLE · 1\n+0 с\nЗамер\nНе хватает баллов, счётчик не меняется · 0\nТренировка · автопауза при срабатывании\nОМ4 · Только учебные данные",
+      "ОМ4\nРабота № 113\n← К приложению\nСЕМЬЯ • КЛУБ / МОЯ ГРУППА\nМониторинг\nПесочница\nУчебный инцидент\nТРЕНИРОВКА · УСКОРЕННОЕ ВРЕМЯ\n+1 мин · R3 · FAMILY_UNAVAILABLE\nПоказаны модельные события. Данные песочницы не меняются.\n←\n5 / 6\n→\nПродолжить\nОшибки списания\nАлерт активен\n3\nсобытий\nПорог ≥ 3\n0\n3\nШаги тренировки\n+1 мин\nУСЛОВИЕ СРАБАТЫВАНИЯ\nСемейное списание недоступно\n\nПоддержка видит сигнал при 3 уникальных requestId с FAMILY_UNAVAILABLE или STORAGE_UNAVAILABLE за 5 минут. Недостаток баллов и ошибки прав исключены.\n\nКАК СНЯТЬ СИГНАЛ\n\nКогда за последние 5 минут остаётся меньше трёх ошибок, сигнал снимается.\n\nОснование · docs/runbook.md:75\nКак вызвать сбой в приложении\n\nУ Бориса включите недоступность семейного модуля и запросите сумму больше личного остатка. Отдельно проверьте «Сбой до записи».\n\nВернуться к данным песочницы\nХод инцидента\nЗаписей · 5\n+1 мин\nСемейное списание недоступно\nR3 · FAMILY_UNAVAILABLE · 3\n+40 с\nЗамер\nR2 · STORAGE_UNAVAILABLE · 2\n+20 с\nЗамер\nДубликат R1 исключён · 1\n+10 с\nЗамер\nR1 · FAMILY_UNAVAILABLE · 1\n+0 с\nЗамер\nНе хватает баллов, счётчик не меняется · 0\nТренировка · автопауза при срабатывании\nОМ4 · Только учебные данные",
+      "ОМ4\nРабота № 113\n← К приложению\nСЕМЬЯ • КЛУБ / МОЯ ГРУППА\nМониторинг\nПесочница\nУчебный инцидент\nТРЕНИРОВКА · УСКОРЕННОЕ ВРЕМЯ\n+5 мин 10 с · R1 вне окна\nПоказаны модельные события. Данные песочницы не меняются.\n←\n6 / 6\n→\nЕщё раз\nОшибки списания\nСигнал снят\n2\nсобытий\nПорог ≥ 3\n0\n3\nШаги тренировки\n+5 мин 10 с\nУСЛОВИЕ СРАБАТЫВАНИЯ\nСемейное списание недоступно\n\nПоддержка видит сигнал при 3 уникальных requestId с FAMILY_UNAVAILABLE или STORAGE_UNAVAILABLE за 5 минут. Недостаток баллов и ошибки прав исключены.\n\nКАК СНЯТЬ СИГНАЛ\n\nКогда за последние 5 минут остаётся меньше трёх ошибок, сигнал снимается.\n\nОснование · docs/runbook.md:75\nКак вызвать сбой в приложении\n\nУ Бориса включите недоступность семейного модуля и запросите сумму больше личного остатка. Отдельно проверьте «Сбой до записи».\n\nВернуться к данным песочницы\nХод инцидента\nЗаписей · 6\n+5 мин 10 с\nСигнал снят\nR1 вне окна · 2\n+1 мин\nСемейное списание недоступно\nR3 · FAMILY_UNAVAILABLE · 3\n+40 с\nЗамер\nR2 · STORAGE_UNAVAILABLE · 2\n+20 с\nЗамер\nДубликат R1 исключён · 1\n+10 с\nЗамер\nR1 · FAMILY_UNAVAILABLE · 1\n+0 с\nЗамер\nНе хватает баллов, счётчик не меняется · 0\nТренировка · автопауза при срабатывании\nОМ4 · Только учебные данные"
+    ]
+  }
+}
